@@ -9,7 +9,7 @@ async function main(){
  if(!key){console.log("No YOUTUBE_API_KEY configured; no records will be promoted.");return;}
  const songs=read("songs.json",[]),prior=read(file,{records:{}});if(!Array.isArray(songs))throw Error("Invalid catalogue");
  const records={...prior.records};const known=new Set(songs.map(s=>s.id));for(const id of Object.keys(records))if(!known.has(id))delete records[id];
- const now=Date.now(),due=songs.filter(G.eligible).filter(s=>{const r=records[s.id],t=Date.parse(r?.checkedAt);return !r||r.gateVersion!==G.version||!Number.isFinite(t)||now-t>(r.status==="auto-qualified"?21:7)*86400000;}).sort((a,b)=>{const aRank=records[a.id]?.status==="auto-qualified"?0:1,bRank=records[b.id]?.status==="auto-qualified"?0:1;return aRank-bRank;}).slice(0,24);
+ const now=Date.now(),due=songs.filter(G.eligible).filter(s=>{const r=records[s.id],t=Date.parse(r?.checkedAt);return !r||r.gateVersion!==G.version||!Number.isFinite(t)||now-t>(r.status==="auto-qualified"?21:7)*86400000;}).sort((a,b)=>{const aRank=records[a.id]?.status==="auto-qualified"?0:1,bRank=records[b.id]?.status==="auto-qualified"?0:1;return aRank-bRank||G.priority(b)-G.priority(a);}).slice(0,24);
  let passed=0,withheld=0;
  for(const s of due){const old=records[s.id];const r=await G.find(s,api,[s.youtubeVideoId,old?.videoId,...(s.metadata?.videoCandidates||[]).map(x=>x.id)]);records[s.id]={...r,checkedAt:r.checkedAt||new Date().toISOString(),gateVersion:G.version};if(r.status==="auto-qualified")passed++;else withheld++;}
  if(due.length||!fs.existsSync(file))fs.writeFileSync(file,JSON.stringify({format:"rnb-youtube-registry-v1",gateVersion:G.version,records},null,2)+"\n");console.log("Checked "+due.length+"; qualified "+passed+"; withheld "+withheld+".");
