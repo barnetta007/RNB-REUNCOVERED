@@ -63,7 +63,7 @@ const ytAdd=el("button","yt-add","＋ Zur Playlist");ytAdd.type="button";ytAdd.a
 const details=el("div","details"),statusLabel=el("label","","Sammlung"),statusSelect=el("select");statusSelect.setAttribute("aria-label","Sammlung: "+s.title);options(statusSelect,["Offen","Wiederentdeckt","Favorit"]);statusSelect.value=status(s);statusSelect.addEventListener("change",()=>setStatus(s,statusSelect.value));statusLabel.append(statusSelect);
 details.append(statusLabel);right.append(stars,ratingline,links,details);
 const m=s.metadata||{},p=prediction(s);
-if(!n&&p?.score!=null){const likely=el("div","likely");likely.append(el("strong","","✦ Likely Score "+p.score+"/100"),el("small","",p.confidence+"e Aussagekraft · "+p.matches+" bewertete Vergleichs-Songs"),el("small","","Gemeinsame Merkmale: "+p.reasons.join(", ")));if(p.neighbors.length)likely.append(el("small","",p.neighbors.map(x=>x.title+" ("+x.rating+"/10)").join(" · ")));right.append(likely);}
+if(!n&&p?.score!=null){const likely=el("div","likely");likely.append(el("strong","","✦ Likely Score "+p.score+"/100"),el("small","",Aussagekraft: "+p.confidence+" · "+p.matches+" bewertete Vergleichs-Songs"),el("small","","Gemeinsame Merkmale: "+p.reasons.join(", ")));if(p.neighbors.length)likely.append(el("small","",p.neighbors.map(x=>x.title+" ("+x.rating+"/10)").join(" · ")));right.append(likely);}
 const credits=[m.producer||s.producer?"Produzent: "+(m.producer||s.producer):"",m.songwriters?.length?"Songwriter: "+m.songwriters.join(", "):"",m.demoFor?"Demo für: "+m.demoFor:""].filter(Boolean);if(credits.length)right.append(el("span","metadata-note",credits.join(" · ")));row.append(identity,right);return row;}
 let collectionView="cards",expandedSong=null,model={scores:new Map(),ratedCount:0};
 const prediction=s=>model.scores.get(s.id);
@@ -79,7 +79,7 @@ function openMetric(mode){
 function rankingTable(){
  const wrap=el("div"),caption=el("p","rank-caption","Tippe auf einen Songtitel, um Sterne, Spotify und Playlist-Aktionen anzuzeigen.");wrap.append(caption);
  const table=el("table","ranking");table.setAttribute("aria-label","Gefilterte Songs");const head=el("thead"),header=el("tr");
- for(const title of ["#","Song / Künstler",$("sort").value==="likely"?"Likely":"Sterne","Anhören"]){const th=el("th","",title);th.scope="col";header.append(th);}head.append(header);table.append(head);
+ for(const title of ["#","Song / Künstler",$("sort").value==="likely"?"Likely":"Sterne / Likely","Anhören"]){const th=el("th","",title);th.scope="col";header.append(th);}head.append(header);table.append(head);
  const body=el("tbody");
  shown.forEach((s,i)=>{const tr=el("tr");tr.id=s.id;
  const number=el("td","rank-num",String(i+1)),name=el("td"),toggle=el("button","rank-song",s.title);toggle.type="button";toggle.setAttribute("aria-expanded",String(expandedSong===s.id));toggle.addEventListener("click",()=>{expandedSong=expandedSong===s.id?null:s.id;render();const next=$(s.id)?.querySelector("button");if(next)next.focus({preventScroll:true});});
