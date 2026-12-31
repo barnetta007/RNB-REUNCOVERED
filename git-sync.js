@@ -21,9 +21,9 @@ function merge(base,local,remote,preference){
 function encode(text){const bytes=new TextEncoder().encode(text);let binary="";for(let i=0;i<bytes.length;i+=8192)binary+=String.fromCharCode(...bytes.subarray(i,i+8192));return btoa(binary);}
 function decode(text){return new TextDecoder().decode(Uint8Array.from(atob(text.replace(/\s/g,"")),c=>c.charCodeAt(0)));}
 function init(bridge){
- const $=id=>document.getElementById(id);let token="",branch="",busy=false,timer=0,blocked=false,session=0;let last="";
+ const $=id=>document.getElementById(id);let token="",branch="",busy=false,timer=0,blocked=false,session=0;let last="",pendingVault=null;const vault=window.RnbGitVault;
  const status=(s)=>{$("gitSyncStatus").textContent=s;$("gitSyncCompact").textContent=token?s:"Git-Sync nicht verbunden";};
- function controls(){$("gitSyncConnect").disabled=busy||!!token;$("gitSyncDisconnect").disabled=busy||!token;$("gitSyncNow").disabled=busy||!token;$("gitSyncToken").disabled=busy||!!token;$("gitPreferLocal").disabled=busy||!token||!blocked;$("gitPreferRemote").disabled=busy||!token||!blocked;}
+ function controls(){const saved=!!vault?.has(),available=!!vault?.supported();for(const id of ["gitVaultUnlock","gitVaultQuick"]) {const b=$(id);if(b){b.hidden=!saved||!!token;b.disabled=busy||!available;}}$("gitVaultSave").disabled=busy||!token||!available;$("gitVaultSave").textContent=pendingVault?"Passkey bestätigen & Token sichern":saved?"Passkey-Speicherung erneuern":"Token mit Passkey merken";$("gitVaultForget").disabled=busy||!saved;$("gitSyncConnect").disabled=busy||!!token;$("gitSyncDisconnect").disabled=busy||!token;$("gitSyncNow").disabled=busy||!token;$("gitSyncToken").disabled=busy||!!token;$("gitPreferLocal").disabled=busy||!token||!blocked;$("gitPreferRemote").disabled=busy||!token||!blocked;}
  function base(){try{const v=JSON.parse(localStorage.getItem(baseKey)||"null");return v?.repo===repo?snapshot(v.data):null;}catch{return null;}}
  function saveBase(data){localStorage.setItem(baseKey,JSON.stringify({repo,data}));}
  async function request(path="",method="GET",body){const res=await fetch(api+path,{method,headers:{"Accept":"application/vnd.github+json","Authorization":"Bearer "+token,"X-GitHub-Api-Version":"2022-11-28",...(body?{"Content-Type":"application/json"}:{})},body:body?JSON.stringify(body):undefined,cache:"no-store",redirect:"error"});return res;}
@@ -47,11 +47,35 @@ function init(bridge){
  }catch(e){status("Nicht synchronisiert: "+e.message+" Lokale Daten bleiben erhalten.");}finally{busy=false;controls();}
  }
  function schedule(){if(!token||blocked)return;clearTimeout(timer);timer=setTimeout(()=>{if(busy){schedule();return;}sync();},8000);}
- $("gitSyncConnect").addEventListener("click",async()=>{if(busy||token)return;const value=$("gitSyncToken").value.trim();$("gitSyncToken").value="";if(!/^github_pat_[A-Za-z0-9_]+$/.test(value)){status("Bitte ein Fine-grained Personal Access Token verwenden.");return;}token=value;session++;blocked=false;busy=true;controls();try{await verify();status("Privates Repository verbunden.");}catch(e){token="";status(e.message);}finally{busy=false;controls();}if(token)sync();});
- $("gitSyncDisconnect").addEventListener("click",()=>{clearTimeout(timer);token="";branch="";session++;blocked=false;status("Getrennt. Lokale Daten bleiben erhalten.");controls();});
+ async function connect(value,fromVault=false){
+ if(busy||token)return;if(!/^github_pat_[A-Za-z0-9_]+$/.test(value)){status("Bitte ein Fine-grained Personal Access Token verwenden.");return;}
+ token=value;session++;blocked=false;busy=true;controls();
+ try{await verify();status("Privates Repository verbunden.");}
+ catch(e){token="";status(e.message+(fromVault?" Bitte gegebenenfalls einen neuen Token eingeben.":""));}
+ finally{busy=false;controls();}if(token)sync();
+ }
+ $("gitSyncConnect").addEventListener("click",()=>{const value=$("gitSyncToken").value.trim();$("gitSyncToken").value="";connect(value);});
+ async function unlockVault(){if(busy||token||!vault?.has())return;busy=true;controls();let value="";
+ try{value=await vault.unlock();}
+ catch(e){status("Passkey-Entsperrung nicht möglich. "+(e.name==="NotAllowedError"?"Abgebrochen oder nicht verfügbar.":e.message)+" Lokale Bewertungen bleiben erhalten.");}
+ finally{busy=false;controls();}if(value)connect(value,true);
+ }
+ $("gitVaultUnlock").addEventListener("click",unlockVault);$("gitVaultQuick").addEventListener("click",unlockVault);
+ $("gitVaultSave").addEventListener("click",async()=>{
+ if(!token||busy||!vault?.supported())return;
+ if(!pendingVault&&vault.has()&&!confirm("Gespeicherte Token-Freigabe durch einen neuen Passkey ersetzen?"))return;
+ busy=true;controls();
+ try{
+ if(!pendingVault){pendingVault=await vault.register();if(!pendingVault.secret){status("Passkey erstellt. Tippe auf „Passkey bestätigen & Token sichern“, um die Verschlüsselung abzuschließen.");return;}}
+ await vault.seal(token,pendingVault);pendingVault=null;status("Token verschlüsselt gespeichert. Beim nächsten Start per Passkey entsperren.");
+ }catch(e){if(pendingVault?.secret)new Uint8Array(pendingVault.secret).fill(0);pendingVault=null;status("Passkey-Speicherung nicht möglich: "+e.message);}
+ finally{busy=false;controls();}
+ });
+ $("gitVaultForget").addEventListener("click",()=>{if(busy||!confirm("Verschlüsselten Token auf diesem Gerät entfernen? Bewertungen und Git-Datei bleiben erhalten."))return;try{vault.forget();status("Verschlüsselte Token-Kopie entfernt.");}catch(e){status("Entfernen nicht möglich: "+e.message);}controls();});
+ $("gitSyncDisconnect").addEventListener("click",()=>{clearTimeout(timer);token="";branch="";session++;blocked=false;if(pendingVault?.secret)new Uint8Array(pendingVault.secret).fill(0);pendingVault=null;status("Getrennt. Lokale Daten bleiben erhalten.");controls();});
  $("gitSyncNow").addEventListener("click",()=>{if(!blocked)sync();else status("Bitte zuerst Konflikte auflösen.");});
  for(const [id,p] of [["gitPreferLocal","local"],["gitPreferRemote","remote"]])$(id).addEventListener("click",()=>{if(confirm("Nur bei widersprüchlichen Einträgen "+(p==="local"?"den lokalen Stand":"den Git-Stand")+" übernehmen?"))sync(p);});
- window.addEventListener("online",schedule);document.addEventListener("visibilitychange",()=>{if(!document.hidden)schedule();});controls();return {schedule};
+ window.addEventListener("online",schedule);document.addEventListener("visibilitychange",()=>{if(!document.hidden)schedule();});controls();if(vault?.has())status("Gespeicherter Token verfügbar. Per Passkey entsperren.");return {schedule};
 }
 root.RnbGitSync={init,merge,equal,clean,empty};
 })(typeof window!=="undefined"?window:globalThis);
