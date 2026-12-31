@@ -39,8 +39,7 @@ async function loadPlaylists(){
 function connect(){
  if(busy)return;
  if(!window.google?.accounts?.oauth2){setMessage("Google-Anmeldung wird nicht geladen. Öffne die Website direkt in Safari und versuche es erneut.");return;}
- const old=token;resetSession();const session=epoch;
- if(old)window.google.accounts.oauth2.revoke(old,()=>{});
+ resetSession();const session=epoch;
  try{
  const client=window.google.accounts.oauth2.initTokenClient({client_id:CLIENT_ID,scope:SCOPE,include_granted_scopes:false,callback:async response=>{
  if(session!==epoch)return;
