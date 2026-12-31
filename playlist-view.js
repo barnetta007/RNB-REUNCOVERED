@@ -58,10 +58,11 @@ async function choose(i,playRequested=false){
  selected=i;render();updateNavigation();$("playlistNow").textContent=v.title;$("playlistWatch").href="https://www.youtube.com/watch?v="+v.id;$("playlistPlayerArea").hidden=false;
  $("playlistPlayerArea").scrollIntoView({block:"start",behavior:"instant"});
  playerStatus("Video bereitstellen …");
- if(ready&&player){try{player.cueVideoById(v.id);playerStatus("Drücke Play im YouTube-Player.");}catch{stopPlayer();return choose(i,false);}return;}
+ if(ready&&player){try{if(playRequested&&canPlay()){player.loadVideoById(v.id);playerStatus("Wiedergabe wird gestartet …");}else{player.cueVideoById(v.id);playerStatus("Drücke Play im YouTube-Player.");}}catch{stopPlayer();return choose(i,false);}return;}
  const version=++playerVersion;
  try{
  await ensureAPI();if(version!==playerVersion||!dialog.open)return;
+ if(player){try{player.destroy();}catch{}player=null;}
  const host=$("playlistPlayerHost");host.replaceChildren();const target=node("div");host.append(target);
  observer?.disconnect();if("IntersectionObserver" in window){observer=new IntersectionObserver(entries=>{playerVisible=entries.some(e=>e.isIntersecting&&e.intersectionRatio>=0.5);pauseIfHidden();},{threshold:[0,0.5,1]});observer.observe(host);}else playerVisible=true;
  player=new YT.Player(target,{width:"100%",height:"100%",videoId:v.id,playerVars:{playsinline:1,autoplay:0,controls:1,origin:location.origin},events:{
@@ -74,7 +75,7 @@ async function choose(i,playRequested=false){
 }
 async function load(){
  clear();const api=window.RnbYT,id=$("playlistSelect").value;
- if(!api?.authorized()||!id){status("Bitte YouTube verbinden und eine Playlist auswählen.");return;}
+ if(!api?.authorized()||!id){$("playlistReload").disabled=false;status("Bitte YouTube verbinden und eine Playlist auswählen.");return;}
  const version=++requestVersion;$("playlistReload").disabled=true;status("Playlist wird geladen …");
  try{const data=await api.readPlaylist(id);if(version!==requestVersion||!dialog.open)return;items=data;render();status("Live von YouTube · Reihenfolge wie in deiner Playlist.");}
  catch(e){if(version===requestVersion)status("Playlist konnte nicht geladen werden: "+e.message);}
