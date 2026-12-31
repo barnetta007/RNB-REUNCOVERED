@@ -52,13 +52,17 @@ function ensureAPI(){
 }
 function canPlay(){return dialog.open&&!document.hidden&&playerVisible;}
 function pauseIfHidden(){if(!canPlay()&&ready)try{player.pauseVideo();}catch{}}
-function next(direction,autoplay=false){const i=updateNavigation()(direction);if(i>=0)choose(i,autoplay);}
+function playableQueue(){return items.map((v,i)=>({v,i})).filter(x=>validId(x.v.id)&&!x.v.unavailable);}
+function syncCurrentFromPlayer(){const queue=playableQueue();const index=player?.getPlaylistIndex?.();if(!Number.isInteger(index)||!queue[index])return;const i=queue[index].i;if(i!==selected){selected=i;render();updateNavigation();$("playlistNow").textContent=items[i].title;$("playlistWatch").href="https://www.youtube.com/watch?v="+items[i].id;}}
+function next(direction){const i=updateNavigation()(direction);if(i>=0)choose(i,true);}
 async function choose(i,playRequested=false){
  const v=items[i];if(!dialog.open||!v||!validId(v.id)||v.unavailable)return;
  selected=i;render();updateNavigation();$("playlistNow").textContent=v.title;$("playlistWatch").href="https://www.youtube.com/watch?v="+v.id;$("playlistPlayerArea").hidden=false;
  // The player remains in the fixed area above the independently scrolling playlist.
  playerStatus("Video bereitstellen …");
- if(ready&&player){try{if(playRequested&&canPlay()){player.loadVideoById(v.id);playerStatus("Wiedergabe wird gestartet …");}else{player.cueVideoById(v.id);playerStatus("Drücke Play im YouTube-Player.");}}catch{stopPlayer();return choose(i,false);}return;}
+ const queue=playableQueue(),index=queue.findIndex(x=>x.i===i),ids=queue.map(x=>x.v.id);
+ if(index<0)return;
+ if(ready&&player){try{if(playRequested&&canPlay()){player.playVideoAt(index);playerStatus("Wiedergabe wird gestartet …");}else{player.cuePlaylist(ids,index,0);playerStatus("Drücke Play im YouTube-Player.");}}catch{stopPlayer();return choose(i,false);}return;}
  const version=++playerVersion;
  try{
  await ensureAPI();if(version!==playerVersion||!dialog.open)return;
@@ -66,10 +70,14 @@ async function choose(i,playRequested=false){
  const host=$("playlistPlayerHost");host.replaceChildren();const target=node("div");host.append(target);
  observer?.disconnect();if("IntersectionObserver" in window){observer=new IntersectionObserver(entries=>{playerVisible=entries.some(e=>e.isIntersecting&&e.intersectionRatio>=0.5);pauseIfHidden();},{threshold:[0,0.5,1]});observer.observe(host);}else playerVisible=true;
  player=new YT.Player(target,{width:"100%",height:"100%",videoId:v.id,playerVars:{playsinline:1,autoplay:0,controls:1,origin:location.origin},events:{
- onReady:()=>{if(version!==playerVersion||!dialog.open)return;ready=true;playerStatus("Drücke Play im YouTube-Player.");},
- onStateChange:e=>{if(version!==playerVersion||!dialog.open)return;if(e.data===1){if(!canPlay()){pauseIfHidden();return;}playerStatus("Wiedergabe über YouTube");}if(e.data===0){const following=updateNavigation()(1);if(following>=0&&canPlay()){const nv=items[following];selected=following;render();updateNavigation();$("playlistNow").textContent=nv.title;$("playlistWatch").href="https://www.youtube.com/watch?v="+nv.id;player.loadVideoById(nv.id);}else playerStatus("Wiedergabe beendet.");}},
+ onReady:()=>{if(version!==playerVersion||!dialog.open)return;ready=true;try{player.cuePlaylist(ids,index,0);player.setLoop(false);playerStatus("Playlist bereit · Einmal Play drücken.");}catch{playerStatus("Playlist konnte nicht vorbereitet werden. Wähle einen Song erneut.");}},
+ onStateChange:e=>{if(version!==playerVersion||!dialog.open)return;
+ if([1,3,5].includes(e.data))syncCurrentFromPlayer();
+ if(e.data===1){if(!canPlay()){pauseIfHidden();return;}playerStatus("Wiedergabe über YouTube · Automatisch weiter");}
+ if(e.data===0){const index=player.getPlaylistIndex();playerStatus(index>=ids.length-1?"Playlist beendet.":"Nächster Song wird geladen …");}
+ },
  onError:()=>{if(version===playerVersion)playerStatus("Dieses Video kann hier nicht abgespielt werden. Öffne es direkt auf YouTube oder wähle einen anderen Song.");},
- onAutoplayBlocked:()=>{if(version===playerVersion)playerStatus("Automatische Wiedergabe blockiert. Drücke Play im Player.");}
+ onAutoplayBlocked:()=>{if(version===playerVersion)playerStatus("iOS hat die Wiedergabe blockiert. Drücke Play im YouTube-Player.");}
  }});
  }catch(e){if(version===playerVersion)playerStatus(e.message+" Du kannst das Video direkt auf YouTube öffnen.");}
 }
