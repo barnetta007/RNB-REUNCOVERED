@@ -23548,5 +23548,1826 @@
         }
       ]
     }
+  },
+  {
+    "id": "rnb-00430",
+    "blogDate": "2008-11-02",
+    "artist": "Atozzio",
+    "title": "Talk Game",
+    "producer": "Maddscientist",
+    "note": "Demo · HOT! (Archiv)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Atozzio+Talk+Game",
+    "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": "Maddscientist",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "atozzio",
+      "producerKeys": [
+        "maddscientist"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "individual",
+          "label": "HOT!",
+          "rating": null,
+          "scale": null,
+          "date": "2008-11-02",
+          "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00431",
+    "blogDate": "2008-11-02",
+    "artist": "Atozzio",
+    "title": "Critical Condition",
+    "producer": "Polow Da Don",
+    "note": "Top 20 (#10) (Chart)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Atozzio+Critical+Condition",
+    "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": "Polow Da Don",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        },
+        {
+          "url": "https://wgif.wordpress.com/2008/10/27/wgif-blow-up/",
+          "fields": [
+            "producer"
+          ],
+          "scope": "separate contemporary listing"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "atozzio",
+      "producerKeys": [
+        "polowdadon"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "chart",
+          "label": "Top 20 (#10)",
+          "rating": null,
+          "scale": null,
+          "date": "2008-11-02",
+          "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00432",
+    "blogDate": "2009-04-04",
+    "artist": "Atozzio",
+    "title": "Coldest",
+    "producer": "",
+    "note": "FULL",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Atozzio+Coldest",
+    "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-040409.html",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-040409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "atozzio",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00433",
+    "blogDate": "2009-09-21",
+    "artist": "Atozzio",
+    "title": "Placements",
+    "producer": "",
+    "note": "",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Atozzio+Placements",
+    "source": "https://waynemusicrnb.blogspot.com/search/label/rnb%202009%20neu",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/search/label/rnb%202009%20neu",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "atozzio",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00434",
+    "blogDate": "2010-12-09",
+    "artist": "Atozzio",
+    "title": "I Quit",
+    "producer": "",
+    "note": "Fan's 3rd Pick (Archiv)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Atozzio+I+Quit",
+    "source": "https://hiphoptarnation.blogspot.com/2010/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://hiphoptarnation.blogspot.com/2010/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "atozzio",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "individual",
+          "label": "Fan's 3rd Pick",
+          "rating": null,
+          "scale": null,
+          "date": "2010-12-09",
+          "source": "https://hiphoptarnation.blogspot.com/2010/"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00435",
+    "blogDate": "2010-05-21",
+    "artist": "Atozzio",
+    "title": "One More Chance",
+    "producer": "",
+    "note": "BANGERS (Paket)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Atozzio+One+More+Chance",
+    "source": "https://dj-jamaica.blogspot.com/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://dj-jamaica.blogspot.com/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "atozzio",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "pack",
+          "label": "BANGERS",
+          "rating": null,
+          "scale": null,
+          "date": "2010-05-21",
+          "source": "https://dj-jamaica.blogspot.com/"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00436",
+    "blogDate": "2010-04-28",
+    "artist": "Atozzio",
+    "title": "Inside The Room",
+    "producer": "",
+    "note": "MUST HAVE EXCLUSIVES (Paket)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Atozzio+Inside+The+Room",
+    "source": "https://dj-jamaica.blogspot.com/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://dj-jamaica.blogspot.com/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "atozzio",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "pack",
+          "label": "MUST HAVE EXCLUSIVES",
+          "rating": null,
+          "scale": null,
+          "date": "2010-04-28",
+          "source": "https://dj-jamaica.blogspot.com/"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00437",
+    "blogDate": "2010-04-26",
+    "artist": "Atozzio",
+    "title": "Holding You Down",
+    "producer": "",
+    "note": "HOT Tracks (Paket)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Atozzio+Holding+You+Down",
+    "source": "https://dj-jamaica.blogspot.com/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://dj-jamaica.blogspot.com/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "atozzio",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "pack",
+          "label": "HOT Tracks",
+          "rating": null,
+          "scale": null,
+          "date": "2010-04-26",
+          "source": "https://dj-jamaica.blogspot.com/"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00438",
+    "blogDate": "2010-04-29",
+    "artist": "Atozzio",
+    "title": "I Cant Take It",
+    "producer": "",
+    "note": "NoShout",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Atozzio+I+Cant+Take+It",
+    "source": "https://electrovsfidgethouse.blogspot.com/search/label/electro%20house%202010%20club%20mix",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://electrovsfidgethouse.blogspot.com/search/label/electro%20house%202010%20club%20mix",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "atozzio",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [
+        "I Can't Take It"
+      ],
+      "archiveRecommendations": [],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00439",
+    "blogDate": "2009-11-01",
+    "artist": "Atozzio",
+    "title": "Til It's Gone",
+    "producer": "",
+    "note": "Chris Brown Demo · Archivmonat; genauer Tag unbekannt",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Atozzio+Til+It's+Gone",
+    "source": "https://letmebeyourlyrics.blogspot.com/2009/11/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": "Chris Brown",
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://letmebeyourlyrics.blogspot.com/2009/11/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "month-level historical source; first of month used for sorting"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "atozzio",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [],
+      "importPriority": "curated-artist-pilot",
+      "blogDatePrecision": "month"
+    }
+  },
+  {
+    "id": "rnb-00440",
+    "blogDate": "2010-12-03",
+    "artist": "Travis Garland",
+    "title": "All About You",
+    "producer": "",
+    "note": "Early demo",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Travis+Garland+All+About+You",
+    "source": "https://benjosandoval.wordpress.com/2010/12/03/travis-garland-believe-fanmade/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Travis Garland",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://benjosandoval.wordpress.com/2010/12/03/travis-garland-believe-fanmade/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "travisgarland",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00441",
+    "blogDate": "2010-12-03",
+    "artist": "Travis Garland",
+    "title": "Heart Speaks First",
+    "producer": "",
+    "note": "Early demo",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Travis+Garland+Heart+Speaks+First",
+    "source": "https://benjosandoval.wordpress.com/2010/12/03/travis-garland-believe-fanmade/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Travis Garland",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://benjosandoval.wordpress.com/2010/12/03/travis-garland-believe-fanmade/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "travisgarland",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00442",
+    "blogDate": "2010-12-03",
+    "artist": "Travis Garland",
+    "title": "Saving My Life",
+    "producer": "",
+    "note": "",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Travis+Garland+Saving+My+Life",
+    "source": "https://benjosandoval.wordpress.com/2010/12/03/travis-garland-believe-fanmade/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Travis Garland",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://benjosandoval.wordpress.com/2010/12/03/travis-garland-believe-fanmade/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "travisgarland",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00443",
+    "blogDate": "2009-11-01",
+    "artist": "Travis Garland",
+    "title": "Twilight",
+    "producer": "",
+    "note": "Archivmonat; genauer Tag unbekannt",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Travis+Garland+Twilight",
+    "source": "https://letmebeyourlyrics.blogspot.com/2009/11/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Travis Garland",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://letmebeyourlyrics.blogspot.com/2009/11/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "month-level historical source; first of month used for sorting"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "travisgarland",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [],
+      "importPriority": "curated-artist-pilot",
+      "blogDatePrecision": "month"
+    }
+  },
+  {
+    "id": "rnb-00444",
+    "blogDate": "2012-10-22",
+    "artist": "Travis Garland",
+    "title": "I Want It All",
+    "producer": "",
+    "note": "Retrospective of 2007–2011 demos",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Travis+Garland+I+Want+It+All",
+    "source": "https://beausic.wordpress.com/2012/10/22/buzz-artist-travis-garland/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Travis Garland",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://beausic.wordpress.com/2012/10/22/buzz-artist-travis-garland/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "retrospective of early demos; individual recording date unknown"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ttzs1IiXTt8",
+          "fields": [
+            "videoCandidates"
+          ],
+          "scope": "candidate video; regional availability and embedding not checked"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "travisgarland",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [
+        {
+          "id": "Ttzs1IiXTt8",
+          "status": "web-discovered candidate; API and recording not verified"
+        }
+      ],
+      "alternateTitles": [],
+      "archiveRecommendations": [],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00445",
+    "blogDate": "2011-09-01",
+    "artist": "JoJo feat. Travis Garland",
+    "title": "When Does It Go Away",
+    "producer": "",
+    "note": "Personal favorite from mixtape (Archiv) · Archivmonat; genauer Tag unbekannt",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=JoJo+feat.+Travis+Garland+When+Does+It+Go+Away",
+    "source": "https://melismaticblog.wordpress.com/2011/09/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "JoJo",
+      "featuredArtists": [
+        "Travis Garland"
+      ],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://melismaticblog.wordpress.com/2011/09/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "month-level historical source; first of month used for sorting"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "jojo",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "individual",
+          "label": "Personal favorite from mixtape",
+          "rating": null,
+          "scale": null,
+          "date": "2011-09-01",
+          "source": "https://melismaticblog.wordpress.com/2011/09/",
+          "datePrecision": "month"
+        }
+      ],
+      "importPriority": "curated-artist-pilot",
+      "blogDatePrecision": "month"
+    }
+  },
+  {
+    "id": "rnb-00446",
+    "blogDate": "2009-08-15",
+    "artist": "Rock City",
+    "title": "A Bad Day",
+    "producer": "",
+    "note": "NoShout",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Rock+City+A+Bad+Day",
+    "source": "https://waynemusicrnb.blogspot.com/2009/08/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Rock City",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/08/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=wSb5PZdJNJI",
+          "fields": [
+            "videoCandidates"
+          ],
+          "scope": "candidate video; regional availability and embedding not checked"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "rockcity",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [
+        {
+          "id": "wSb5PZdJNJI",
+          "status": "web-discovered candidate; API and recording not verified"
+        }
+      ],
+      "alternateTitles": [
+        "Bad Day"
+      ],
+      "archiveRecommendations": [],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00447",
+    "blogDate": "2008-11-02",
+    "artist": "Rock City",
+    "title": "Be My Dancer",
+    "producer": "",
+    "note": "HOT!! (Archiv)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Rock+City+Be+My+Dancer",
+    "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Rock City",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "rockcity",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "individual",
+          "label": "HOT!!",
+          "rating": null,
+          "scale": null,
+          "date": "2008-11-02",
+          "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00448",
+    "blogDate": "2008-10-28",
+    "artist": "Rock City",
+    "title": "Money On My Mind",
+    "producer": "",
+    "note": "HOT!! (Archiv)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Rock+City+Money+On+My+Mind",
+    "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Rock City",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=JX_Y3kaRrjM",
+          "fields": [
+            "videoCandidates"
+          ],
+          "scope": "candidate video; regional availability and embedding not checked"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "rockcity",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [
+        {
+          "id": "JX_Y3kaRrjM",
+          "status": "web-discovered candidate; API and recording not verified"
+        }
+      ],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "individual",
+          "label": "HOT!!",
+          "rating": null,
+          "scale": null,
+          "date": "2008-10-28",
+          "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00449",
+    "blogDate": "2010-01-01",
+    "artist": "Rock City",
+    "title": "You're Still Here",
+    "producer": "",
+    "note": "Best of January 2010 (Compilation) · Archivmonat; genauer Tag unbekannt",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Rock+City+You're+Still+Here",
+    "source": "https://www.paperblog.fr/2888271/mixtape-mensuelle-best-of-january-2010/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Rock City",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://www.paperblog.fr/2888271/mixtape-mensuelle-best-of-january-2010/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "month-level historical source; first of month used for sorting"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "rockcity",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "compilation",
+          "label": "Best of January 2010",
+          "rating": null,
+          "scale": null,
+          "date": "2010-01-01",
+          "source": "https://www.paperblog.fr/2888271/mixtape-mensuelle-best-of-january-2010/",
+          "datePrecision": "month"
+        }
+      ],
+      "importPriority": "curated-artist-pilot",
+      "blogDatePrecision": "month"
+    }
+  },
+  {
+    "id": "rnb-00450",
+    "blogDate": "2010-06-17",
+    "artist": "Rock City",
+    "title": "Listening To Tupac",
+    "producer": "",
+    "note": "BANGERS (Paket)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Rock+City+Listening+To+Tupac",
+    "source": "https://dj-jamaica.blogspot.com/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Rock City",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://dj-jamaica.blogspot.com/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "rockcity",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "pack",
+          "label": "BANGERS",
+          "rating": null,
+          "scale": null,
+          "date": "2010-06-17",
+          "source": "https://dj-jamaica.blogspot.com/"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00451",
+    "blogDate": "2009-09-21",
+    "artist": "Tony Collins",
+    "title": "Fall In Love",
+    "producer": "Oak",
+    "note": "",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Tony+Collins+Fall+In+Love",
+    "source": "https://waynemusicrnb.blogspot.com/search/label/rnb%202009%20neu",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Tony Collins",
+      "featuredArtists": [],
+      "producer": "Oak",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/search/label/rnb%202009%20neu",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "tonycollins",
+      "producerKeys": [
+        "oak"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00452",
+    "blogDate": "2010-06-03",
+    "artist": "Tony Collins",
+    "title": "Can I Love You",
+    "producer": "",
+    "note": "BANGERS (Paket)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Tony+Collins+Can+I+Love+You",
+    "source": "https://dj-jamaica.blogspot.com/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Tony Collins",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://dj-jamaica.blogspot.com/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "tonycollins",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "pack",
+          "label": "BANGERS",
+          "rating": null,
+          "scale": null,
+          "date": "2010-06-03",
+          "source": "https://dj-jamaica.blogspot.com/"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00453",
+    "blogDate": "2010-01-01",
+    "artist": "Tony Collins",
+    "title": "Whine For Me",
+    "producer": "",
+    "note": "Best of January 2010 (Compilation) · Archivmonat; genauer Tag unbekannt",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Tony+Collins+Whine+For+Me",
+    "source": "https://www.paperblog.fr/2888271/mixtape-mensuelle-best-of-january-2010/",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Tony Collins",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://www.paperblog.fr/2888271/mixtape-mensuelle-best-of-january-2010/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "month-level historical source; first of month used for sorting"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "tonycollins",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "compilation",
+          "label": "Best of January 2010",
+          "rating": null,
+          "scale": null,
+          "date": "2010-01-01",
+          "source": "https://www.paperblog.fr/2888271/mixtape-mensuelle-best-of-january-2010/",
+          "datePrecision": "month"
+        }
+      ],
+      "importPriority": "curated-artist-pilot",
+      "blogDatePrecision": "month"
+    }
+  },
+  {
+    "id": "rnb-00454",
+    "blogDate": "2008-10-28",
+    "artist": "D. Brown",
+    "title": "Separated",
+    "producer": "",
+    "note": "HOT!! (Archiv)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=D.+Brown+Separated",
+    "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "dbrown",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "individual",
+          "label": "HOT!!",
+          "rating": null,
+          "scale": null,
+          "date": "2008-10-28",
+          "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00455",
+    "blogDate": "2008-11-02",
+    "artist": "D. Brown",
+    "title": "Underwater",
+    "producer": "",
+    "note": "HOTT!! (Archiv)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=D.+Brown+Underwater",
+    "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "dbrown",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "individual",
+          "label": "HOTT!!",
+          "rating": null,
+          "scale": null,
+          "date": "2008-11-02",
+          "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00456",
+    "blogDate": "2008-11-02",
+    "artist": "Claude Kelly",
+    "title": "Disguised Devil",
+    "producer": "Brian Kennedy",
+    "note": "HOOTT!! (Archiv)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Claude+Kelly+Disguised+Devil",
+    "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Claude Kelly",
+      "featuredArtists": [],
+      "producer": "Brian Kennedy",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "claudekelly",
+      "producerKeys": [
+        "briankennedy"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "individual",
+          "label": "HOOTT!!",
+          "rating": null,
+          "scale": null,
+          "date": "2008-11-02",
+          "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00457",
+    "blogDate": "2008-11-02",
+    "artist": "Claude Kelly",
+    "title": "Because Of Love",
+    "producer": "",
+    "note": "HOT!! (Archiv)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Claude+Kelly+Because+Of+Love",
+    "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Claude Kelly",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "claudekelly",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "individual",
+          "label": "HOT!!",
+          "rating": null,
+          "scale": null,
+          "date": "2008-11-02",
+          "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00458",
+    "blogDate": "2008-11-02",
+    "artist": "Jackie Boyz",
+    "title": "Bye Bye",
+    "producer": "",
+    "note": "HOT!! (Archiv)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Jackie+Boyz+Bye+Bye",
+    "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Jackie Boyz",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "jackieboyz",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "individual",
+          "label": "HOT!!",
+          "rating": null,
+          "scale": null,
+          "date": "2008-11-02",
+          "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
+  },
+  {
+    "id": "rnb-00459",
+    "blogDate": "2008-11-02",
+    "artist": "Jackie Boyz",
+    "title": "Translation",
+    "producer": "Oak",
+    "note": "HOTT!! (Archiv)",
+    "focus": true,
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Jackie+Boyz+Translation",
+    "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+    "spotifyAvailable": null,
+    "spotifyUrl": null,
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 2,
+      "primaryArtist": "Jackie Boyz",
+      "featuredArtists": [],
+      "producer": "Oak",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical source found; pending YouTube qualification",
+      "evidence": [
+        {
+          "url": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer",
+            "archiveRecommendations"
+          ],
+          "scope": "historical blog or forum listing; date from source excerpt"
+        }
+      ],
+      "catalogueCategory": "R&B historical curated import candidate",
+      "artistKey": "jackieboyz",
+      "producerKeys": [
+        "oak"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "archiveRecommendations": [
+        {
+          "kind": "individual",
+          "label": "HOTT!!",
+          "rating": null,
+          "scale": null,
+          "date": "2008-11-02",
+          "source": "https://hidecodesgalore.forumotion.net/t1609-rnb-songs"
+        }
+      ],
+      "importPriority": "curated-artist-pilot"
+    }
   }
 ]
