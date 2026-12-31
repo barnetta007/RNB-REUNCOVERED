@@ -2,7 +2,7 @@
 (function(root){"use strict";
 const fields=["ratings","marks","spotifyChecks"],format="rnb-reuncovered-personal-v1",repo="barnetta007/RNB-PERSONAL-DATA",api="https://api.github.com/repos/"+repo,baseKey="rnb-reuncovered-sync-base-v1",file="personal.json";
 const empty=()=>({ratings:{},marks:{},spotifyChecks:{}});
-const valid=(k,v)=>k==="ratings"?Number.isInteger(v)&&v>=1&&v<=10:k==="marks"?["Wiederentdeckt","Favorit"].includes(v):typeof v==="boolean";
+const valid=(k,v)=>k==="ratings"?Number.isInteger(v)&&v>=1&&v<=10:k==="marks"?["Wiederentdeckt","Favorit","Not applicable"].includes(v):typeof v==="boolean";
 function clean(data){if(!data||typeof data!=="object"||data.format!==format)throw Error("Ungültiges Sicherungsformat.");const out=empty();for(const k of fields){const m=data[k];if(!m||typeof m!=="object"||Array.isArray(m))throw Error("Ungültiges Feld: "+k);for(const [id,v] of Object.entries(m)){if(!/^rnb-\d{5,}$/.test(id)||!valid(k,v))throw Error("Ungültiger Eintrag: "+k+" / "+id);out[k][id]=v;}}return out;}
 const snapshot=data=>clean({...data,format});
 function equal(a,b){return fields.every(k=>{const ak=Object.keys(a[k]),bk=Object.keys(b[k]);return ak.length===bk.length&&ak.every(id=>Object.hasOwn(b[k],id)&&a[k][id]===b[k][id]);});}
