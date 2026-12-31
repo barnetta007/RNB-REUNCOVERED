@@ -23,7 +23,7 @@ function decode(text){return new TextDecoder().decode(Uint8Array.from(atob(text.
 function init(bridge){
  const $=id=>document.getElementById(id);let token="",branch="",busy=false,timer=0,blocked=false,session=0;let last="",pendingVault=null;const vault=window.RnbGitVault;
  const status=(s)=>{$("gitSyncStatus").textContent=s;$("gitSyncCompact").textContent=token?s:"Git-Sync nicht verbunden";};
- function controls(){const saved=!!vault?.has(),available=!!vault?.supported();for(const id of ["gitVaultUnlock","gitVaultQuick"]) {const b=$(id);if(b){b.hidden=!saved||!!token;b.disabled=busy||!available;}}$("gitVaultSave").disabled=busy||!token||!available;$("gitVaultSave").textContent=pendingVault?"Passkey bestätigen & Token sichern":saved?"Passkey-Speicherung erneuern":"Token mit Passkey merken";$("gitVaultForget").disabled=busy||!saved;$("gitSyncConnect").disabled=busy||!!token;$("gitSyncDisconnect").disabled=busy||!token;$("gitSyncNow").disabled=busy||!token;$("gitSyncToken").disabled=busy||!!token;$("gitPreferLocal").disabled=busy||!token||!blocked;$("gitPreferRemote").disabled=busy||!token||!blocked;}
+ function controls(){const saved=!!vault?.has(),available=!!vault?.supported();for(const id of ["gitVaultUnlock","gitVaultQuick"]) {const b=$(id);if(b){b.hidden=!saved||!!token;b.disabled=busy||!available;}}const save=$("gitVaultSave"),forget=$("gitVaultForget");if(save){save.disabled=busy||!token||!available;save.textContent=pendingVault?"Passkey bestätigen & Token sichern":saved?"Passkey-Speicherung erneuern":"Token mit Passkey merken";}if(forget)forget.disabled=busy||!saved;$("gitSyncConnect").disabled=busy||!!token;$("gitSyncDisconnect").disabled=busy||!token;$("gitSyncNow").disabled=busy||!token;$("gitSyncToken").disabled=busy||!!token;$("gitPreferLocal").disabled=busy||!token||!blocked;$("gitPreferRemote").disabled=busy||!token||!blocked;}
  function base(){try{const v=JSON.parse(localStorage.getItem(baseKey)||"null");return v?.repo===repo?snapshot(v.data):null;}catch{return null;}}
  function saveBase(data){localStorage.setItem(baseKey,JSON.stringify({repo,data}));}
  async function request(path="",method="GET",body){const res=await fetch(api+path,{method,headers:{"Accept":"application/vnd.github+json","Authorization":"Bearer "+token,"X-GitHub-Api-Version":"2022-11-28",...(body?{"Content-Type":"application/json"}:{})},body:body?JSON.stringify(body):undefined,cache:"no-store",redirect:"error"});return res;}
@@ -60,8 +60,8 @@ function init(bridge){
  catch(e){status("Passkey-Entsperrung nicht möglich. "+(e.name==="NotAllowedError"?"Abgebrochen oder nicht verfügbar.":e.message)+" Lokale Bewertungen bleiben erhalten.");}
  finally{busy=false;controls();}if(value)connect(value,true);
  }
- $("gitVaultUnlock").addEventListener("click",unlockVault);$("gitVaultQuick").addEventListener("click",unlockVault);
- $("gitVaultSave").addEventListener("click",async()=>{
+ $("gitVaultUnlock")?.addEventListener("click",unlockVault);$("gitVaultQuick")?.addEventListener("click",unlockVault);
+ $("gitVaultSave")?.addEventListener("click",async()=>{
  if(!token||busy||!vault?.supported())return;
  if(!pendingVault&&vault.has()&&!confirm("Gespeicherte Token-Freigabe durch einen neuen Passkey ersetzen?"))return;
  busy=true;controls();
@@ -71,7 +71,7 @@ function init(bridge){
  }catch(e){if(pendingVault?.secret)new Uint8Array(pendingVault.secret).fill(0);pendingVault=null;status("Passkey-Speicherung nicht möglich: "+e.message);}
  finally{busy=false;controls();}
  });
- $("gitVaultForget").addEventListener("click",()=>{if(busy||!confirm("Verschlüsselten Token auf diesem Gerät entfernen? Bewertungen und Git-Datei bleiben erhalten."))return;try{vault.forget();status("Verschlüsselte Token-Kopie entfernt.");}catch(e){status("Entfernen nicht möglich: "+e.message);}controls();});
+ $("gitVaultForget")?.addEventListener("click",()=>{if(busy||!confirm("Verschlüsselten Token auf diesem Gerät entfernen? Bewertungen und Git-Datei bleiben erhalten."))return;try{vault.forget();status("Verschlüsselte Token-Kopie entfernt.");}catch(e){status("Entfernen nicht möglich: "+e.message);}controls();});
  $("gitSyncDisconnect").addEventListener("click",()=>{clearTimeout(timer);token="";branch="";session++;blocked=false;if(pendingVault?.secret)new Uint8Array(pendingVault.secret).fill(0);pendingVault=null;status("Getrennt. Lokale Daten bleiben erhalten.");controls();});
  $("gitSyncNow").addEventListener("click",()=>{if(!blocked)sync();else status("Bitte zuerst Konflikte auflösen.");});
  for(const [id,p] of [["gitPreferLocal","local"],["gitPreferRemote","remote"]])$(id).addEventListener("click",()=>{if(confirm("Nur bei widersprüchlichen Einträgen "+(p==="local"?"den lokalen Stand":"den Git-Stand")+" übernehmen?"))sync(p);});
