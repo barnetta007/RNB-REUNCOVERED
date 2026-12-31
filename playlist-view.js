@@ -13,7 +13,7 @@ function stopPlayer(){
  if(player){try{player.destroy();}catch{}player=null;}
  $("playlistPlayerHost").replaceChildren();$("playlistPlayerArea").hidden=true;
 }
-function clear(){requestVersion++;stopPlayer();items=[];selected=-1;$("playlistRows").replaceChildren();$("playlistCount").textContent="";$("playlistSearch").value="";updateNavigation();}
+function clear(){requestVersion++;stopPlayer();items=[];selected=-1;const scroll=$("playlistScroll");if(scroll)scroll.scrollTop=0;$("playlistRows").replaceChildren();$("playlistCount").textContent="";$("playlistSearch").value="";updateNavigation();}
 function updateNavigation(){
  const find=(direction)=>{for(let i=selected+direction;i>=0&&i<items.length;i+=direction)if(validId(items[i].id)&&!items[i].unavailable)return i;return -1;};
  $("playlistPrevious").disabled=selected<0||find(-1)<0;
@@ -21,7 +21,7 @@ function updateNavigation(){
  return find;
 }
 function render(){
- const q=$("playlistSearch").value.trim().toLocaleLowerCase(),frag=document.createDocumentFragment();let count=0;
+ const scroll=$("playlistScroll"),offset=scroll?.scrollTop||0;const q=$("playlistSearch").value.trim().toLocaleLowerCase(),frag=document.createDocumentFragment();let count=0;
  items.forEach((v,i)=>{
  if(q&&!([v.title,v.channel].join(" ").toLocaleLowerCase().includes(q)))return;
  count++;
@@ -37,7 +37,7 @@ function render(){
  row.append(num,info,actions);frag.append(row);
  });
  $("playlistRows").replaceChildren(frag);$("playlistCount").textContent=(q?count+" / ":"")+items.length+" Videos";
- if(!count)$("playlistRows").append(node("p",q?"Keine Treffer.":"Diese Playlist enthält keine sichtbaren Einträge.","settings-intro"));
+ if(!count)$("playlistRows").append(node("p",q?"Keine Treffer.":"Diese Playlist enthält keine sichtbaren Einträge.","settings-intro"));if(scroll)scroll.scrollTop=offset;
 }
 function ensureAPI(){
  if(window.YT?.Player)return Promise.resolve();
@@ -56,7 +56,7 @@ function next(direction,autoplay=false){const i=updateNavigation()(direction);if
 async function choose(i,playRequested=false){
  const v=items[i];if(!dialog.open||!v||!validId(v.id)||v.unavailable)return;
  selected=i;render();updateNavigation();$("playlistNow").textContent=v.title;$("playlistWatch").href="https://www.youtube.com/watch?v="+v.id;$("playlistPlayerArea").hidden=false;
- $("playlistPlayerArea").scrollIntoView({block:"start",behavior:"instant"});
+ // The player remains in the fixed area above the independently scrolling playlist.
  playerStatus("Video bereitstellen …");
  if(ready&&player){try{if(playRequested&&canPlay()){player.loadVideoById(v.id);playerStatus("Wiedergabe wird gestartet …");}else{player.cueVideoById(v.id);playerStatus("Drücke Play im YouTube-Player.");}}catch{stopPlayer();return choose(i,false);}return;}
  const version=++playerVersion;
@@ -95,7 +95,7 @@ $("openMyPlaylist").addEventListener("click",open);
 $("playlistClose").addEventListener("click",()=>dialog.close());
 $("playlistReload").addEventListener("click",load);
 $("playlistSelect").addEventListener("change",load);
-$("playlistSearch").addEventListener("input",render);
+$("playlistSearch").addEventListener("input",()=>{const scroll=$("playlistScroll");if(scroll)scroll.scrollTop=0;render();});
 $("playlistPrevious").addEventListener("click",()=>next(-1));
 $("playlistNext").addEventListener("click",()=>next(1));
 dialog.addEventListener("close",clear);
