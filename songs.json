@@ -13,7 +13,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Inkwell",
       "featuredArtists": [],
       "producer": "Brian Kennedy",
@@ -41,7 +41,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "inkwell",
+      "producerKeys": [
+        "briankennedy"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -58,7 +66,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Inkwell",
       "featuredArtists": [],
       "producer": "Brian Kennedy",
@@ -86,7 +94,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "inkwell",
+      "producerKeys": [
+        "briankennedy"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -103,7 +119,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Drew (of Varsity)",
       "featuredArtists": [],
       "producer": null,
@@ -130,7 +146,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "drewofvarsity",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -147,7 +169,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Drew (of Varsity)",
       "featuredArtists": [],
       "producer": null,
@@ -174,7 +196,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "drewofvarsity",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -191,7 +219,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Pierre Medor",
       "featuredArtists": [],
       "producer": "Cornaboyz",
@@ -219,7 +247,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "pierremedor",
+      "producerKeys": [
+        "cornerboyz"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -236,7 +272,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Pierre Medor",
       "featuredArtists": [],
       "producer": "Cornaboyz",
@@ -264,7 +300,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "pierremedor",
+      "producerKeys": [
+        "cornerboyz"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -281,7 +325,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Stevie Hoang",
       "featuredArtists": [],
       "producer": null,
@@ -309,7 +353,12 @@
           "mode": null,
           "sourceType": "third-party reported",
           "verifiedAgainstBlogAudio": false
-        }
+        },
+        "songwriters": [
+          "Stevie Hoang",
+          "Blac Boi"
+        ],
+        "reportedProducer": "Stevie Hoang"
       },
       "sourceStatus": "additional sources found; exact archive audio identity not verified",
       "evidence": [
@@ -336,8 +385,43 @@
             "relatedRelease.audioFeatures"
           ],
           "scope": "third-party metrics for featured recording; not verified against archive audio"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IffBS2M62EE",
+          "fields": [
+            "videoCandidates"
+          ],
+          "scope": "artist-channel upload, March 8 2009; archive audio identity not verified"
+        },
+        {
+          "url": "https://utaten.com/songWriter/4534/",
+          "fields": [
+            "relatedRelease.songwriters"
+          ],
+          "scope": "composition credits for Ex-Player with Blac Boi"
+        },
+        {
+          "url": "https://lyricsweb.com/song/stevie-hoang/stevie-hoang-ex-player",
+          "fields": [
+            "relatedRelease.reportedProducer"
+          ],
+          "scope": "secondary credit for released recording"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "steviehoang",
+      "producerKeys": [],
+      "lyricThemes": [
+        "commitment",
+        "romance"
+      ],
+      "videoCandidates": [
+        {
+          "id": "IffBS2M62EE",
+          "status": "artist/title match; audio unverified"
+        }
+      ],
+      "alternateTitles": []
     }
   },
   {
@@ -354,7 +438,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Mateo",
       "featuredArtists": [],
       "producer": null,
@@ -381,7 +465,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "mateo",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -398,7 +488,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Sammie",
       "featuredArtists": [],
       "producer": "Cornerboyz",
@@ -426,7 +516,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "sammie",
+      "producerKeys": [
+        "cornerboyz"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -443,7 +541,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "D. Brown",
       "featuredArtists": [],
       "producer": "Streetrunnerz",
@@ -471,7 +569,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "dbrown",
+      "producerKeys": [
+        "streetrunnerz"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -488,7 +594,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Evan",
       "featuredArtists": [],
       "producer": "Meco",
@@ -516,7 +622,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "evan",
+      "producerKeys": [
+        "meco"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -533,7 +647,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "K-Young",
       "featuredArtists": [],
       "producer": null,
@@ -560,7 +674,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "kyoung",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -577,7 +697,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "K-Young",
       "featuredArtists": [
         "DJ Dokker & DJ Philo"
@@ -608,7 +728,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "kyoung",
+      "producerKeys": [
+        "hoodproduction"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -625,7 +753,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rico Love",
       "featuredArtists": [],
       "producer": "Jackpot",
@@ -654,7 +782,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "ricolove",
+      "producerKeys": [
+        "jackpot"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -671,7 +807,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Christian Robinson",
       "featuredArtists": [],
       "producer": "Konvict",
@@ -699,7 +835,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "christianrobinson",
+      "producerKeys": [
+        "konvict"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -716,7 +860,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Steven Christopher",
       "featuredArtists": [],
       "producer": "Juggernauts",
@@ -744,7 +888,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "stevenchristopher",
+      "producerKeys": [
+        "juggernauts"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -761,7 +913,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "D. Brown",
       "featuredArtists": [],
       "producer": "Travis Cherry",
@@ -789,7 +941,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "dbrown",
+      "producerKeys": [
+        "travischerry"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -806,7 +966,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Johnta Austin",
       "featuredArtists": [],
       "producer": null,
@@ -833,7 +993,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "johntaaustin",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -850,7 +1016,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rico Love",
       "featuredArtists": [],
       "producer": null,
@@ -877,7 +1043,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "ricolove",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -894,7 +1066,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Franchesca",
       "featuredArtists": [],
       "producer": null,
@@ -924,7 +1096,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "franchesca",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -941,7 +1119,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Pierre Medor",
       "featuredArtists": [],
       "producer": "Cornaboyz",
@@ -969,7 +1147,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "pierremedor",
+      "producerKeys": [
+        "cornerboyz"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -986,7 +1172,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Tony Love",
       "featuredArtists": [],
       "producer": null,
@@ -1013,7 +1199,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "tonylove",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1030,7 +1222,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Tony Love",
       "featuredArtists": [],
       "producer": null,
@@ -1057,7 +1249,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "tonylove",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1074,7 +1272,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Claude Kelly",
       "featuredArtists": [],
       "producer": "Young Boyz",
@@ -1102,7 +1300,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "claudekelly",
+      "producerKeys": [
+        "youngboyz"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1119,7 +1325,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "D. Brown",
       "featuredArtists": [],
       "producer": "Meco",
@@ -1147,7 +1353,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "dbrown",
+      "producerKeys": [
+        "meco"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1164,7 +1378,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "D. Brown",
       "featuredArtists": [],
       "producer": "Meco",
@@ -1180,7 +1394,7 @@
         "mood": null
       },
       "relatedRelease": null,
-      "sourceStatus": "historical archive metadata; not individually reverified",
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
       "evidence": [
         {
           "url": "https://waynemusicrnb.blogspot.com/2009/03/",
@@ -1192,8 +1406,26 @@
             "demoFor"
           ],
           "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://www.vagalume.com.br/d-brown/parachute.html",
+          "fields": [
+            "lyricThemes"
+          ],
+          "scope": "theme classification from attributed lyrics, not audio"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "dbrown",
+      "producerKeys": [
+        "meco"
+      ],
+      "lyricThemes": [
+        "romance",
+        "infidelity"
+      ],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1210,7 +1442,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Evan",
       "featuredArtists": [],
       "producer": "Meco",
@@ -1238,7 +1470,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "evan",
+      "producerKeys": [
+        "meco"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1255,7 +1495,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Jason Derulo",
       "featuredArtists": [],
       "producer": null,
@@ -1282,7 +1522,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "jasonderulo",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1299,7 +1545,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rock City",
       "featuredArtists": [],
       "producer": "Full Scale",
@@ -1327,7 +1573,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "rockcity",
+      "producerKeys": [
+        "fullscale"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1344,7 +1598,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rico Love",
       "featuredArtists": [],
       "producer": null,
@@ -1371,7 +1625,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "ricolove",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1388,7 +1648,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Innate Forte",
       "featuredArtists": [],
       "producer": "FutureBoy",
@@ -1416,7 +1676,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "innateforte",
+      "producerKeys": [
+        "futureboy"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1433,7 +1701,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rob (of One Chance)",
       "featuredArtists": [],
       "producer": null,
@@ -1460,7 +1728,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "robofonechance",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1477,7 +1751,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "The Curve",
       "featuredArtists": [],
       "producer": "Overcomers",
@@ -1505,7 +1779,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "thecurve",
+      "producerKeys": [
+        "overcomers"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1522,7 +1804,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Ezekiel Lewis",
       "featuredArtists": [],
       "producer": "The Clutch & Darkchild",
@@ -1550,7 +1832,16 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "ezekiellewis",
+      "producerKeys": [
+        "theclutch",
+        "darkchild"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1567,7 +1858,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Lokz",
       "featuredArtists": [],
       "producer": "Boi Wonda",
@@ -1596,7 +1887,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "lokz",
+      "producerKeys": [
+        "boiwonda"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1613,7 +1912,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Myko",
       "featuredArtists": [],
       "producer": "Roy Hamilton",
@@ -1641,7 +1940,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "myko",
+      "producerKeys": [
+        "royhamilton"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1658,7 +1965,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "The Good Guys",
       "featuredArtists": [],
       "producer": null,
@@ -1686,7 +1993,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "thegoodguys",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1703,7 +2016,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Claude Kelly",
       "featuredArtists": [],
       "producer": null,
@@ -1730,7 +2043,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "claudekelly",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1747,7 +2066,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "D. Brown",
       "featuredArtists": [],
       "producer": null,
@@ -1774,7 +2093,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "dbrown",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1791,7 +2116,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "D. Brown",
       "featuredArtists": [],
       "producer": null,
@@ -1818,7 +2143,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "dbrown",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1835,7 +2166,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "D. Brown",
       "featuredArtists": [],
       "producer": null,
@@ -1862,7 +2193,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "dbrown",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1879,7 +2216,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "D. Brown",
       "featuredArtists": [],
       "producer": null,
@@ -1906,7 +2243,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "dbrown",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1923,7 +2266,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "D. Brown",
       "featuredArtists": [],
       "producer": "Meco",
@@ -1951,7 +2294,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "dbrown",
+      "producerKeys": [
+        "meco"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -1968,7 +2319,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rob (of One Chance)",
       "featuredArtists": [],
       "producer": "Meco",
@@ -1996,7 +2347,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "robofonechance",
+      "producerKeys": [
+        "meco"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2013,7 +2372,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Casey Boyz",
       "featuredArtists": [],
       "producer": null,
@@ -2040,7 +2399,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "caseyboyz",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2057,7 +2422,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Hakim",
       "featuredArtists": [],
       "producer": "Konvict",
@@ -2085,7 +2450,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "hakim",
+      "producerKeys": [
+        "konvict"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2102,7 +2475,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Niyana",
       "featuredArtists": [],
       "producer": "C-Major",
@@ -2130,7 +2503,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "niyana",
+      "producerKeys": [
+        "cmajor"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2147,7 +2528,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "J Blue",
       "featuredArtists": [
         "Freckles"
@@ -2178,7 +2559,16 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "jblue",
+      "producerKeys": [
+        "harveymason",
+        "briankennedy"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2195,7 +2585,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Yung Ram",
       "featuredArtists": [
         "Jackie Boyz"
@@ -2225,7 +2615,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "yungram",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2242,7 +2638,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Bryan Ellis",
       "featuredArtists": [],
       "producer": null,
@@ -2269,7 +2665,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "bryanellis",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2286,7 +2688,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Bryan Ellis",
       "featuredArtists": [
         "David Rush"
@@ -2316,7 +2718,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "bryanellis",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2333,7 +2741,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Massari",
       "featuredArtists": [],
       "producer": "Justin Forsley",
@@ -2397,7 +2805,15 @@
           ],
           "scope": "official music video"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "massari",
+      "producerKeys": [
+        "justinforsley"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2414,7 +2830,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rock City",
       "featuredArtists": [],
       "producer": null,
@@ -2441,7 +2857,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "rockcity",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2458,7 +2880,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "The Good Guys",
       "featuredArtists": [],
       "producer": null,
@@ -2485,7 +2907,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "thegoodguys",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2502,7 +2930,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "The Good Guys",
       "featuredArtists": [],
       "producer": "TGG",
@@ -2531,7 +2959,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "thegoodguys",
+      "producerKeys": [
+        "tgg"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2548,7 +2984,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "The Good Guys",
       "featuredArtists": [],
       "producer": null,
@@ -2575,7 +3011,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "thegoodguys",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2592,7 +3034,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Sean Davis",
       "featuredArtists": [],
       "producer": "Bangladesh",
@@ -2620,7 +3062,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "seandavis",
+      "producerKeys": [
+        "bangladesh"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2637,7 +3087,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Andre Merritt",
       "featuredArtists": [],
       "producer": "Brian Kennedy",
@@ -2665,7 +3115,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "andremerritt",
+      "producerKeys": [
+        "briankennedy"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2682,7 +3140,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Taj Jackson",
       "featuredArtists": [],
       "producer": "Underdogs",
@@ -2710,7 +3168,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "tajjackson",
+      "producerKeys": [
+        "underdogs"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2727,7 +3193,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Marlon Coles",
       "featuredArtists": [],
       "producer": null,
@@ -2754,7 +3220,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "marloncoles",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2771,7 +3243,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Jordyn Taylor",
       "featuredArtists": [],
       "producer": "Stargate",
@@ -2787,7 +3259,7 @@
         "mood": null
       },
       "relatedRelease": null,
-      "sourceStatus": "historical archive metadata; not individually reverified",
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
       "evidence": [
         {
           "url": "https://waynemusicrnb.blogspot.com/2009/03/",
@@ -2798,8 +3270,26 @@
             "producer"
           ],
           "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://musiconline.com.br/jordyn-taylor/dream-you-to-life/",
+          "fields": [
+            "lyricThemes"
+          ],
+          "scope": "theme classification from attributed lyrics, not audio"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "jordyntaylor",
+      "producerKeys": [
+        "stargate"
+      ],
+      "lyricThemes": [
+        "longing",
+        "romance"
+      ],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2816,7 +3306,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Atozzio",
       "featuredArtists": [],
       "producer": "Soulshock & Karlin",
@@ -2832,7 +3322,7 @@
         "mood": null
       },
       "relatedRelease": null,
-      "sourceStatus": "historical archive metadata; not individually reverified",
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
       "evidence": [
         {
           "url": "https://waynemusicrnb.blogspot.com/2009/03/",
@@ -2843,8 +3333,27 @@
             "producer"
           ],
           "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://musiconline.com.br/atozzio/try-again/",
+          "fields": [
+            "lyricThemes"
+          ],
+          "scope": "theme classification from attributed lyrics, not audio"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "atozzio",
+      "producerKeys": [
+        "soulshock",
+        "karlin"
+      ],
+      "lyricThemes": [
+        "reconciliation",
+        "regret"
+      ],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2861,7 +3370,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "FDM",
       "featuredArtists": [],
       "producer": "Stargate",
@@ -2889,7 +3398,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "fdm",
+      "producerKeys": [
+        "stargate"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2906,7 +3423,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "London",
       "featuredArtists": [],
       "producer": "WoodWorks",
@@ -2934,7 +3451,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "london",
+      "producerKeys": [
+        "woodworks"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -2951,7 +3476,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Chrishan",
       "featuredArtists": [
         "J. Watts"
@@ -2989,7 +3514,15 @@
           "scope": "contemporary track listing, 2009-03-25",
           "note": "Blog entry omits featured artist; exact audio version not verified."
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "chrishan",
+      "producerKeys": [
+        "chrishandotson"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3006,7 +3539,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Lil' One",
       "featuredArtists": [
         "Casely"
@@ -3036,7 +3569,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "lilone",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3053,7 +3592,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "London",
       "featuredArtists": [],
       "producer": null,
@@ -3080,7 +3619,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "london",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3097,7 +3642,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Claude Kelly",
       "featuredArtists": [],
       "producer": null,
@@ -3124,7 +3669,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "claudekelly",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3141,7 +3692,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Claude Kelly",
       "featuredArtists": [],
       "producer": null,
@@ -3168,7 +3719,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "claudekelly",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3185,7 +3742,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Jackie Boyz",
       "featuredArtists": [],
       "producer": "MdL",
@@ -3213,7 +3770,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "jackieboyz",
+      "producerKeys": [
+        "mdl"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3230,7 +3795,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Lee Carr",
       "featuredArtists": [],
       "producer": "Mental Instruments",
@@ -3258,7 +3823,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "leecarr",
+      "producerKeys": [
+        "mentalinstruments"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3275,7 +3848,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Jenson Vaughan",
       "featuredArtists": [],
       "producer": null,
@@ -3302,7 +3875,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "jensonvaughan",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3319,7 +3898,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "D. Brown",
       "featuredArtists": [],
       "producer": null,
@@ -3346,7 +3925,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "dbrown",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3363,7 +3948,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Lil Eddie",
       "featuredArtists": [],
       "producer": "Ryan Leslie",
@@ -3379,7 +3964,7 @@
         "mood": null
       },
       "relatedRelease": null,
-      "sourceStatus": "historical archive metadata; not individually reverified",
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
       "evidence": [
         {
           "url": "https://waynemusicrnb.blogspot.com/2009/03/",
@@ -3390,8 +3975,23 @@
             "producer"
           ],
           "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ryan_Leslie_discography",
+          "fields": [
+            "producer"
+          ],
+          "scope": "secondary discography corroborates historical producer credit"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "lileddie",
+      "producerKeys": [
+        "ryanleslie"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3408,7 +4008,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Deepside",
       "featuredArtists": [],
       "producer": "Stargate",
@@ -3436,7 +4036,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "deepside",
+      "producerKeys": [
+        "stargate"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3453,7 +4061,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Donnellshawn",
       "featuredArtists": [],
       "producer": "Timbaland",
@@ -3481,7 +4089,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "donnellshawn",
+      "producerKeys": [
+        "timbaland"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3498,7 +4114,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rock City",
       "featuredArtists": [],
       "producer": "Darkchild",
@@ -3526,7 +4142,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "rockcity",
+      "producerKeys": [
+        "darkchild"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3543,7 +4167,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Mateo",
       "featuredArtists": [],
       "producer": "M-Status",
@@ -3571,7 +4195,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "mateo",
+      "producerKeys": [
+        "mstatus"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3588,7 +4220,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "London",
       "featuredArtists": [],
       "producer": "Twice As Nice",
@@ -3616,7 +4248,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "london",
+      "producerKeys": [
+        "twiceasnice"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3633,7 +4273,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Devin",
       "featuredArtists": [],
       "producer": "Oak",
@@ -3661,7 +4301,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "devin",
+      "producerKeys": [
+        "oak"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3678,7 +4326,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Mike Winans",
       "featuredArtists": [],
       "producer": "MdL",
@@ -3707,7 +4355,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "mikewinans",
+      "producerKeys": [
+        "mdl"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3724,7 +4380,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Taj Jackson",
       "featuredArtists": [],
       "producer": "Darkchild",
@@ -3752,7 +4408,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "tajjackson",
+      "producerKeys": [
+        "darkchild"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3769,7 +4433,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "K-Young",
       "featuredArtists": [],
       "producer": "LaFonte",
@@ -3797,7 +4461,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "kyoung",
+      "producerKeys": [
+        "lafonte"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3814,7 +4486,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Steven Russell",
       "featuredArtists": [],
       "producer": "Los Da Mystro",
@@ -3842,7 +4514,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "stevenrussell",
+      "producerKeys": [
+        "losdamystro"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3859,7 +4539,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Day 26",
       "featuredArtists": [
         "K-Young"
@@ -3908,7 +4588,13 @@
           ],
           "scope": "official album version"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "day26",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3925,7 +4611,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "DonnellShawn",
       "featuredArtists": [],
       "producer": null,
@@ -3952,7 +4638,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "donnellshawn",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -3969,7 +4661,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "DonnellShawn",
       "featuredArtists": [],
       "producer": null,
@@ -3996,7 +4688,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "donnellshawn",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4013,7 +4711,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "FDM",
       "featuredArtists": [],
       "producer": "D Smith",
@@ -4041,7 +4739,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "fdm",
+      "producerKeys": [
+        "dsmith"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4058,7 +4764,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Marlon Coles",
       "featuredArtists": [],
       "producer": "Young Yonny",
@@ -4086,7 +4792,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "marloncoles",
+      "producerKeys": [
+        "youngyonny"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4103,7 +4817,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Atozzio",
       "featuredArtists": [],
       "producer": "Phantom Boyz",
@@ -4131,7 +4845,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "atozzio",
+      "producerKeys": [
+        "phantomboyz"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4148,7 +4870,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Claude Kelly",
       "featuredArtists": [],
       "producer": "Jim Jonsin",
@@ -4176,7 +4898,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "claudekelly",
+      "producerKeys": [
+        "jimjonsin"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4193,7 +4923,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "D. Brown",
       "featuredArtists": [],
       "producer": "Travis Cherry",
@@ -4221,7 +4951,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "dbrown",
+      "producerKeys": [
+        "travischerry"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4238,7 +4976,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Jackie Boyz",
       "featuredArtists": [],
       "producer": null,
@@ -4254,7 +4992,7 @@
         "mood": null
       },
       "relatedRelease": null,
-      "sourceStatus": "historical archive metadata; not individually reverified",
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
       "evidence": [
         {
           "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
@@ -4264,8 +5002,22 @@
             "blogDate"
           ],
           "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://music-me-n-you.blogspot.com/2009/04/?m=0",
+          "fields": [
+            "artist",
+            "title"
+          ],
+          "scope": "second historical blog listing"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "jackieboyz",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4282,7 +5034,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Johnta Austin",
       "featuredArtists": [],
       "producer": "B. Cox",
@@ -4350,7 +5102,15 @@
           ],
           "scope": "Usher recording"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "johntaaustin",
+      "producerKeys": [
+        "bryanmichaelcox"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4367,7 +5127,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "LaShawn Daniels",
       "featuredArtists": [],
       "producer": "Stargate",
@@ -4395,7 +5155,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "lashawndaniels",
+      "producerKeys": [
+        "stargate"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4412,7 +5180,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "LaShawn Daniels",
       "featuredArtists": [],
       "producer": null,
@@ -4439,7 +5207,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "lashawndaniels",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4456,7 +5230,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "LaShawn Daniels",
       "featuredArtists": [],
       "producer": "The Trak StarZ",
@@ -4484,7 +5258,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "lashawndaniels",
+      "producerKeys": [
+        "thetrakstarz"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4501,7 +5283,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rock City",
       "featuredArtists": [
         "Mason Dixie"
@@ -4532,7 +5314,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "rockcity",
+      "producerKeys": [
+        "hipnotik"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4549,7 +5339,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Chris Echols",
       "featuredArtists": [],
       "producer": null,
@@ -4576,7 +5366,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "chrisechols",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4593,7 +5389,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rico Love",
       "featuredArtists": [],
       "producer": "Eric Hudson",
@@ -4621,7 +5417,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "ricolove",
+      "producerKeys": [
+        "erichudson"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4638,7 +5442,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rico Love",
       "featuredArtists": [],
       "producer": "Eric Hudson",
@@ -4666,7 +5470,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "ricolove",
+      "producerKeys": [
+        "erichudson"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4683,7 +5495,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Nasri",
       "featuredArtists": [],
       "producer": null,
@@ -4710,7 +5522,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "nasri",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4727,7 +5545,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Atozzio",
       "featuredArtists": [],
       "producer": "2xl",
@@ -4743,7 +5561,7 @@
         "mood": null
       },
       "relatedRelease": null,
-      "sourceStatus": "historical archive metadata; not individually reverified",
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
       "evidence": [
         {
           "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
@@ -4754,7 +5572,34 @@
             "producer"
           ],
           "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/double-l-presents-rnb-flavour-61.html",
+          "fields": [
+            "alternateTitles"
+          ],
+          "scope": "contemporaneous mixtape spelling"
+        },
+        {
+          "url": "https://www.muzikum.eu/en/atozzio/unhealthy-love-lyrics",
+          "fields": [
+            "lyricThemes"
+          ],
+          "scope": "theme classification from attributed lyrics"
         }
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "atozzio",
+      "producerKeys": [
+        "2xl"
+      ],
+      "lyricThemes": [
+        "relationship-conflict",
+        "reconciliation"
+      ],
+      "videoCandidates": [],
+      "alternateTitles": [
+        "Unhealthy Love"
       ]
     }
   },
@@ -4772,7 +5617,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Claude Kelly",
       "featuredArtists": [],
       "producer": null,
@@ -4799,7 +5644,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "claudekelly",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4816,7 +5667,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Claude Kelly",
       "featuredArtists": [],
       "producer": null,
@@ -4831,8 +5682,24 @@
         "danceability": null,
         "mood": null
       },
-      "relatedRelease": null,
-      "sourceStatus": "historical archive metadata; not individually reverified",
+      "relatedRelease": {
+        "artist": "Alexis Jordan",
+        "title": "The Air That I Breathe",
+        "year": 2011,
+        "isrc": "USQX91001524",
+        "songwriters": [
+          "Claude Kelly",
+          "Mikkel Storleer Eriksen",
+          "Tor Erik Hermansen"
+        ],
+        "conflictingSongwriters": [
+          "Claude Kelly",
+          "Espen Lind",
+          "Amund Bjørklund"
+        ],
+        "creditStatus": "unresolved; excluded from recommendation inputs"
+      },
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
       "evidence": [
         {
           "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
@@ -4842,8 +5709,45 @@
             "blogDate"
           ],
           "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6eICBlse7Ys",
+          "fields": [
+            "videoCandidates",
+            "lyricThemes"
+          ],
+          "scope": "2010 upload with matching artist/title; theme classification from description"
+        },
+        {
+          "url": "https://credits.fm/isrc/USQX91001524",
+          "fields": [
+            "relatedRelease.songwriters",
+            "relatedRelease.isrc"
+          ],
+          "scope": "Alexis Jordan recording; conflicting writer attribution in secondary source"
+        },
+        {
+          "url": "https://lyricstranslate.com/en/alexis-jordan-air-i-breathe-lyrics.html",
+          "fields": [
+            "relatedRelease.conflictingSongwriters"
+          ],
+          "scope": "alternate composition credit; not resolved"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "claudekelly",
+      "producerKeys": [],
+      "lyricThemes": [
+        "romance",
+        "devotion"
+      ],
+      "videoCandidates": [
+        {
+          "id": "6eICBlse7Ys",
+          "status": "artist/title match; audio unverified"
+        }
+      ],
+      "alternateTitles": []
     }
   },
   {
@@ -4860,7 +5764,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Claude Kelly",
       "featuredArtists": [],
       "producer": "Glen Mosley",
@@ -4888,7 +5792,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "claudekelly",
+      "producerKeys": [
+        "glenmosley"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4905,7 +5817,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Lil Eddie",
       "featuredArtists": [],
       "producer": null,
@@ -4932,7 +5844,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "lileddie",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -4949,7 +5867,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Lil Eddie",
       "featuredArtists": [],
       "producer": null,
@@ -4965,7 +5883,7 @@
         "mood": null
       },
       "relatedRelease": null,
-      "sourceStatus": "historical archive metadata; not individually reverified",
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
       "evidence": [
         {
           "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
@@ -4975,6 +5893,37 @@
             "blogDate"
           ],
           "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://www.vagalume.com.br/lil-eddie/surrender.html",
+          "fields": [
+            "lyricThemes"
+          ],
+          "scope": "theme classification from attributed lyrics"
+        },
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/double-l-presents-rnb-flavour-61.html",
+          "fields": [
+            "mixtapeAppearances"
+          ],
+          "scope": "contemporary mixtape track listing"
+        }
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "lileddie",
+      "producerKeys": [],
+      "lyricThemes": [
+        "infidelity",
+        "relationship-conflict"
+      ],
+      "videoCandidates": [],
+      "alternateTitles": [],
+      "mixtapeAppearances": [
+        {
+          "title": "R'n'B Flavour 61",
+          "date": "2009-04-26",
+          "track": 16,
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/double-l-presents-rnb-flavour-61.html"
         }
       ]
     }
@@ -4993,7 +5942,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Johnta Austin",
       "featuredArtists": [],
       "producer": null,
@@ -5021,7 +5970,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "johntaaustin",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -5038,7 +5993,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Donnell Shawn",
       "featuredArtists": [],
       "producer": "Battery5",
@@ -5066,7 +6021,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "donnellshawn",
+      "producerKeys": [
+        "battery5"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -5083,7 +6046,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Jackie Boyz",
       "featuredArtists": [],
       "producer": null,
@@ -5110,7 +6073,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "jackieboyz",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -5127,7 +6096,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rock City",
       "featuredArtists": [],
       "producer": "Hipnotiks",
@@ -5155,7 +6124,15 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "rockcity",
+      "producerKeys": [
+        "hipnotiks"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -5172,7 +6149,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Lil Eddie",
       "featuredArtists": [],
       "producer": null,
@@ -5250,7 +6227,13 @@
           ],
           "scope": "album listing, not exact blog audio"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "lileddie",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -5267,7 +6250,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rock City",
       "featuredArtists": [],
       "producer": null,
@@ -5294,7 +6277,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "rockcity",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -5311,7 +6300,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Claude Kelly",
       "featuredArtists": [],
       "producer": "Soulshock & Karlin",
@@ -5339,7 +6328,16 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "claudekelly",
+      "producerKeys": [
+        "soulshock",
+        "karlin"
+      ],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -5356,7 +6354,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Rock City",
       "featuredArtists": [],
       "producer": null,
@@ -5383,7 +6381,13 @@
           ],
           "scope": "existing historical blog record"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "rockcity",
+      "producerKeys": [],
+      "lyricThemes": [],
+      "videoCandidates": [],
+      "alternateTitles": []
     }
   },
   {
@@ -5400,7 +6404,7 @@
     "spotifyUrl": null,
     "spotifyCheckedAt": null,
     "metadata": {
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "primaryArtist": "Lil Eddie",
       "featuredArtists": [],
       "producer": null,
@@ -5416,7 +6420,7 @@
         "mood": null
       },
       "relatedRelease": null,
-      "sourceStatus": "historical archive metadata; not individually reverified",
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
       "evidence": [
         {
           "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-260409.html",
@@ -5426,8 +6430,30 @@
             "blogDate"
           ],
           "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://www.bandmine.com/lileddiemusic/videos/2/0Q-BBlZQmdg",
+          "fields": [
+            "videoCandidates",
+            "lyricThemes"
+          ],
+          "scope": "2011 video listing, matching artist/title; theme classification from description"
         }
-      ]
+      ],
+      "catalogueCategory": "R&B blog listing",
+      "artistKey": "lileddie",
+      "producerKeys": [],
+      "lyricThemes": [
+        "longing",
+        "regret"
+      ],
+      "videoCandidates": [
+        {
+          "id": "0Q-BBlZQmdg",
+          "status": "third-party video listing; playback and audio unverified"
+        }
+      ],
+      "alternateTitles": []
     }
   }
 ]
