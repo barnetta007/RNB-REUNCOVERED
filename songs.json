@@ -11,7 +11,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Inkwell",
+      "featuredArtists": [],
+      "producer": "Brian Kennedy",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00002",
@@ -25,7 +56,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Inkwell",
+      "featuredArtists": [],
+      "producer": "Brian Kennedy",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00003",
@@ -39,7 +101,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Drew (of Varsity)",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00004",
@@ -53,7 +145,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Drew (of Varsity)",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00005",
@@ -67,7 +189,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Pierre Medor",
+      "featuredArtists": [],
+      "producer": "Cornaboyz",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00006",
@@ -81,7 +234,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Pierre Medor",
+      "featuredArtists": [],
+      "producer": "Cornaboyz",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00007",
@@ -95,7 +279,66 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Stevie Hoang",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": {
+        "artist": "Stevie Hoang",
+        "featuredArtists": [
+          "Blac Boi"
+        ],
+        "album": "All Night Long",
+        "year": 2009,
+        "audioFeatures": {
+          "bpm": 150.1,
+          "key": "A",
+          "mode": null,
+          "sourceType": "third-party reported",
+          "verifiedAgainstBlogAudio": false
+        }
+      },
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://avex.jp/stevie/index.php?a=disco_detail&id=2",
+          "fields": [
+            "relatedRelease.featuredArtists",
+            "relatedRelease.album"
+          ],
+          "scope": "label discography; album contains multiple versions"
+        },
+        {
+          "url": "https://trackify.am/track/5kDldl4mPj1ZdSzgAtven6/tempo",
+          "fields": [
+            "relatedRelease.audioFeatures"
+          ],
+          "scope": "third-party metrics for featured recording; not verified against archive audio"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00008",
@@ -109,7 +352,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Mateo",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00009",
@@ -123,7 +396,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Sammie",
+      "featuredArtists": [],
+      "producer": "Cornerboyz",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00010",
@@ -137,7 +441,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": "Streetrunnerz",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00011",
@@ -151,7 +486,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Evan",
+      "featuredArtists": [],
+      "producer": "Meco",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00012",
@@ -165,7 +531,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "K-Young",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00013",
@@ -179,7 +575,41 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "K-Young",
+      "featuredArtists": [
+        "DJ Dokker & DJ Philo"
+      ],
+      "producer": "Hood Production",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer",
+            "featuredArtists"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00014",
@@ -193,7 +623,39 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rico Love",
+      "featuredArtists": [],
+      "producer": "Jackpot",
+      "songwriters": [],
+      "demoFor": "Mario",
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer",
+            "demoFor"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00015",
@@ -207,7 +669,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Christian Robinson",
+      "featuredArtists": [],
+      "producer": "Konvict",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00016",
@@ -221,7 +714,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Steven Christopher",
+      "featuredArtists": [],
+      "producer": "Juggernauts",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00017",
@@ -235,7 +759,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": "Travis Cherry",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00018",
@@ -249,7 +804,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Johnta Austin",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00019",
@@ -263,7 +848,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rico Love",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00020",
@@ -277,7 +892,40 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Franchesca",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [
+        "Claude Kelly"
+      ],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "songwriters"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00021",
@@ -291,7 +939,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Pierre Medor",
+      "featuredArtists": [],
+      "producer": "Cornaboyz",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00022",
@@ -305,7 +984,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Tony Love",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00023",
@@ -319,7 +1028,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Tony Love",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00024",
@@ -333,7 +1072,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Claude Kelly",
+      "featuredArtists": [],
+      "producer": "Young Boyz",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00025",
@@ -347,7 +1117,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": "Meco",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00026",
@@ -361,7 +1162,39 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": "Meco",
+      "songwriters": [],
+      "demoFor": "Mario",
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer",
+            "demoFor"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00027",
@@ -375,7 +1208,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Evan",
+      "featuredArtists": [],
+      "producer": "Meco",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00028",
@@ -389,7 +1253,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Jason Derulo",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00029",
@@ -403,7 +1297,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rock City",
+      "featuredArtists": [],
+      "producer": "Full Scale",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00030",
@@ -417,7 +1342,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rico Love",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00031",
@@ -431,7 +1386,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Innate Forte",
+      "featuredArtists": [],
+      "producer": "FutureBoy",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00032",
@@ -445,7 +1431,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rob (of One Chance)",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00033",
@@ -459,7 +1475,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "The Curve",
+      "featuredArtists": [],
+      "producer": "Overcomers",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00034",
@@ -473,7 +1520,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Ezekiel Lewis",
+      "featuredArtists": [],
+      "producer": "The Clutch & Darkchild",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00035",
@@ -487,7 +1565,39 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Lokz",
+      "featuredArtists": [],
+      "producer": "Boi Wonda",
+      "songwriters": [],
+      "demoFor": "Chris Brown",
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer",
+            "demoFor"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00036",
@@ -501,7 +1611,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Myko",
+      "featuredArtists": [],
+      "producer": "Roy Hamilton",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00037",
@@ -515,7 +1656,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "The Good Guys",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": "Chris Brown",
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "demoFor"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00038",
@@ -529,7 +1701,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Claude Kelly",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00039",
@@ -543,7 +1745,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00040",
@@ -557,7 +1789,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00041",
@@ -571,7 +1833,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00042",
@@ -585,7 +1877,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00043",
@@ -599,7 +1921,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": "Meco",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00044",
@@ -613,7 +1966,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rob (of One Chance)",
+      "featuredArtists": [],
+      "producer": "Meco",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00045",
@@ -627,7 +2011,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Casey Boyz",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00046",
@@ -641,7 +2055,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Hakim",
+      "featuredArtists": [],
+      "producer": "Konvict",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00047",
@@ -655,7 +2100,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Niyana",
+      "featuredArtists": [],
+      "producer": "C-Major",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00048",
@@ -669,7 +2145,41 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "J Blue",
+      "featuredArtists": [
+        "Freckles"
+      ],
+      "producer": "Harvey Mason & Brian Kennedy",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer",
+            "featuredArtists"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00049",
@@ -683,7 +2193,40 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Yung Ram",
+      "featuredArtists": [
+        "Jackie Boyz"
+      ],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "featuredArtists"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00050",
@@ -697,7 +2240,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Bryan Ellis",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00051",
@@ -711,7 +2284,40 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Bryan Ellis",
+      "featuredArtists": [
+        "David Rush"
+      ],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "featuredArtists"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00052",
@@ -725,7 +2331,74 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Massari",
+      "featuredArtists": [],
+      "producer": "Justin Forsley",
+      "songwriters": [
+        "Sari Abboud",
+        "Rupert Gayle",
+        "Justin Forsley"
+      ],
+      "demoFor": null,
+      "genreTags": [
+        "R&B",
+        "pop"
+      ],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": {
+        "artist": "Massari",
+        "album": "Forever Massari",
+        "durationSeconds": 189,
+        "year": 2009,
+        "youtubeVideoId": "dyYj5iEfUv4"
+      },
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bad_Girl_(Massari_song)",
+          "fields": [
+            "producer",
+            "songwriters",
+            "genreTags"
+          ],
+          "scope": "released single; historical blog audio version not verified"
+        },
+        {
+          "url": "https://www.qobuz.com/au-en/album/forever-massari-massari/0044003772571",
+          "fields": [
+            "songwriters",
+            "relatedRelease"
+          ],
+          "scope": "official album recording"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dyYj5iEfUv4",
+          "fields": [
+            "relatedRelease.youtubeVideoId"
+          ],
+          "scope": "official music video"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00053",
@@ -739,7 +2412,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rock City",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00054",
@@ -753,7 +2456,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "The Good Guys",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00055",
@@ -767,7 +2500,39 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "The Good Guys",
+      "featuredArtists": [],
+      "producer": "TGG",
+      "songwriters": [],
+      "demoFor": "Chris Brown",
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer",
+            "demoFor"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00056",
@@ -781,7 +2546,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "The Good Guys",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00057",
@@ -795,7 +2590,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Sean Davis",
+      "featuredArtists": [],
+      "producer": "Bangladesh",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00058",
@@ -809,7 +2635,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Andre Merritt",
+      "featuredArtists": [],
+      "producer": "Brian Kennedy",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00059",
@@ -823,7 +2680,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Taj Jackson",
+      "featuredArtists": [],
+      "producer": "Underdogs",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00060",
@@ -837,7 +2725,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Marlon Coles",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00061",
@@ -851,7 +2769,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Jordyn Taylor",
+      "featuredArtists": [],
+      "producer": "Stargate",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00062",
@@ -865,7 +2814,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": "Soulshock & Karlin",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00063",
@@ -879,7 +2859,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "FDM",
+      "featuredArtists": [],
+      "producer": "Stargate",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00064",
@@ -893,7 +2904,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "London",
+      "featuredArtists": [],
+      "producer": "WoodWorks",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00065",
@@ -907,7 +2949,48 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Chrishan",
+      "featuredArtists": [
+        "J. Watts"
+      ],
+      "producer": "Chrishan Dotson",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://djbooth.net/songs/chrishan-ft-j-watts-red-jeans/",
+          "fields": [
+            "producer",
+            "featuredArtists"
+          ],
+          "scope": "contemporary track listing, 2009-03-25",
+          "note": "Blog entry omits featured artist; exact audio version not verified."
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00066",
@@ -921,7 +3004,40 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Lil' One",
+      "featuredArtists": [
+        "Casely"
+      ],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "featuredArtists"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00067",
@@ -935,7 +3051,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "London",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00068",
@@ -949,7 +3095,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Claude Kelly",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00069",
@@ -963,7 +3139,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Claude Kelly",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00070",
@@ -977,7 +3183,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Jackie Boyz",
+      "featuredArtists": [],
+      "producer": "MdL",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00071",
@@ -991,7 +3228,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Lee Carr",
+      "featuredArtists": [],
+      "producer": "Mental Instruments",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00072",
@@ -1005,7 +3273,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Jenson Vaughan",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00073",
@@ -1019,7 +3317,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00074",
@@ -1033,7 +3361,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Lil Eddie",
+      "featuredArtists": [],
+      "producer": "Ryan Leslie",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00075",
@@ -1047,7 +3406,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Deepside",
+      "featuredArtists": [],
+      "producer": "Stargate",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00076",
@@ -1061,7 +3451,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Donnellshawn",
+      "featuredArtists": [],
+      "producer": "Timbaland",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00077",
@@ -1075,7 +3496,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rock City",
+      "featuredArtists": [],
+      "producer": "Darkchild",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00078",
@@ -1089,7 +3541,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Mateo",
+      "featuredArtists": [],
+      "producer": "M-Status",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00079",
@@ -1103,7 +3586,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "London",
+      "featuredArtists": [],
+      "producer": "Twice As Nice",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00080",
@@ -1117,7 +3631,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Devin",
+      "featuredArtists": [],
+      "producer": "Oak",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00081",
@@ -1131,7 +3676,39 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Mike Winans",
+      "featuredArtists": [],
+      "producer": "MdL",
+      "songwriters": [],
+      "demoFor": "Day26",
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer",
+            "demoFor"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00082",
@@ -1145,7 +3722,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Taj Jackson",
+      "featuredArtists": [],
+      "producer": "Darkchild",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00083",
@@ -1159,7 +3767,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "K-Young",
+      "featuredArtists": [],
+      "producer": "LaFonte",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00084",
@@ -1173,7 +3812,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Steven Russell",
+      "featuredArtists": [],
+      "producer": "Los Da Mystro",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00085",
@@ -1187,7 +3857,59 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Day 26",
+      "featuredArtists": [
+        "K-Young"
+      ],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": {
+        "artist": "DAY26",
+        "album": "Forever in a Day",
+        "year": 2009,
+        "producer": "Rob Holladay"
+      },
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "featuredArtists"
+          ],
+          "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "relatedRelease.producer"
+          ],
+          "scope": "March 27 DAY26 entry; March 31 K-Young feature version not confirmed identical"
+        },
+        {
+          "url": "https://www.qobuz.com/au-en/album/forever-in-a-day-day26/0075679986252",
+          "fields": [
+            "relatedRelease.album"
+          ],
+          "scope": "official album version"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00086",
@@ -1201,7 +3923,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "DonnellShawn",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00087",
@@ -1215,7 +3967,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "DonnellShawn",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00088",
@@ -1229,7 +4011,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "FDM",
+      "featuredArtists": [],
+      "producer": "D Smith",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00089",
@@ -1243,7 +4056,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/03/",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Marlon Coles",
+      "featuredArtists": [],
+      "producer": "Young Yonny",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/03/",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00090",
@@ -1257,7 +4101,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-090409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": "Phantom Boyz",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-090409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00091",
@@ -1271,7 +4146,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Claude Kelly",
+      "featuredArtists": [],
+      "producer": "Jim Jonsin",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00092",
@@ -1285,7 +4191,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "D. Brown",
+      "featuredArtists": [],
+      "producer": "Travis Cherry",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00093",
@@ -1299,7 +4236,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Jackie Boyz",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00094",
@@ -1313,7 +4280,78 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Johnta Austin",
+      "featuredArtists": [],
+      "producer": "B. Cox",
+      "songwriters": [
+        "Johnta Austin",
+        "Usher Raymond",
+        "Craig Love",
+        "Bryan Michael Cox",
+        "Kendrick Dean"
+      ],
+      "demoFor": "Usher",
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": {
+        "artist": "Usher",
+        "album": "Here I Stand",
+        "year": 2008,
+        "durationSeconds": 296,
+        "producers": [
+          "Bryan Michael Cox",
+          "Craig Love",
+          "Wyldcard",
+          "Johnta Austin"
+        ],
+        "youtubeVideoId": "mUhVrkTY1LU"
+      },
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer",
+            "demoFor"
+          ],
+          "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://www.easysong.com/search/songs/song-copyright-holder-information.aspx?s=506401",
+          "fields": [
+            "songwriters"
+          ],
+          "scope": "composition credits"
+        },
+        {
+          "url": "https://www.qobuz.com/us-en/album/here-i-stand-usher/0888880526199",
+          "fields": [
+            "relatedRelease"
+          ],
+          "scope": "Usher release, not Johnta Austin demo"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mUhVrkTY1LU",
+          "fields": [
+            "relatedRelease.youtubeVideoId"
+          ],
+          "scope": "Usher recording"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00095",
@@ -1327,7 +4365,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "LaShawn Daniels",
+      "featuredArtists": [],
+      "producer": "Stargate",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00096",
@@ -1341,7 +4410,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "LaShawn Daniels",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00097",
@@ -1355,7 +4454,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "LaShawn Daniels",
+      "featuredArtists": [],
+      "producer": "The Trak StarZ",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00098",
@@ -1369,7 +4499,41 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rock City",
+      "featuredArtists": [
+        "Mason Dixie"
+      ],
+      "producer": "Hipnotik",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer",
+            "featuredArtists"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00099",
@@ -1383,7 +4547,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Chris Echols",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00100",
@@ -1397,7 +4591,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rico Love",
+      "featuredArtists": [],
+      "producer": "Eric Hudson",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00101",
@@ -1411,7 +4636,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rico Love",
+      "featuredArtists": [],
+      "producer": "Eric Hudson",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00102",
@@ -1425,7 +4681,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Nasri",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-120409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00103",
@@ -1439,7 +4725,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Atozzio",
+      "featuredArtists": [],
+      "producer": "2xl",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00104",
@@ -1453,7 +4770,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Claude Kelly",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00105",
@@ -1467,7 +4814,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Claude Kelly",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00106",
@@ -1481,7 +4858,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Claude Kelly",
+      "featuredArtists": [],
+      "producer": "Glen Mosley",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00107",
@@ -1495,7 +4903,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Lil Eddie",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00108",
@@ -1509,7 +4947,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Lil Eddie",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00109",
@@ -1523,7 +4991,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Johnta Austin",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": "Mario",
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "demoFor"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00110",
@@ -1537,7 +5036,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Donnell Shawn",
+      "featuredArtists": [],
+      "producer": "Battery5",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-150409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00111",
@@ -1551,7 +5081,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-160409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Jackie Boyz",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-160409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00112",
@@ -1565,7 +5125,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-160409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rock City",
+      "featuredArtists": [],
+      "producer": "Hipnotiks",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-160409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00113",
@@ -1579,7 +5170,88 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-200409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Lil Eddie",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [
+        "E. Serrano",
+        "J. Alte",
+        "T. Rogstad"
+      ],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": {
+        "artist": "Lil Eddie",
+        "album": "City of My Heart",
+        "year": 2009,
+        "spotifyAlbumUrl": "https://open.spotify.com/album/28Au9dCoVtWpmjQWTCjeuN",
+        "producerCredits": [
+          {
+            "name": "Big City",
+            "source": "https://musicbase.net/city-of-my-heart",
+            "release": "2009 album listing"
+          },
+          {
+            "name": "Lil Eddie",
+            "source": "https://music.apple.com/gb/song/1633131932",
+            "release": "2022 anniversary release"
+          }
+        ]
+      },
+      "sourceStatus": "additional sources found; exact archive audio identity not verified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-200409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        },
+        {
+          "url": "https://manhattanrecordings.jp/discography/city-of-my-heart/",
+          "fields": [
+            "relatedRelease.album",
+            "relatedRelease.year"
+          ],
+          "scope": "label discography"
+        },
+        {
+          "url": "https://music.apple.com/gb/song/1633131932",
+          "fields": [
+            "songwriters",
+            "relatedRelease.producerCredits"
+          ],
+          "scope": "2022 anniversary version; recording match unverified"
+        },
+        {
+          "url": "https://musicbase.net/city-of-my-heart",
+          "fields": [
+            "relatedRelease.producerCredits"
+          ],
+          "scope": "2009 album listing; conflicting producer credit remains unresolved"
+        },
+        {
+          "url": "https://open.spotify.com/album/28Au9dCoVtWpmjQWTCjeuN",
+          "fields": [
+            "relatedRelease.spotifyAlbumUrl"
+          ],
+          "scope": "album listing, not exact blog audio"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00114",
@@ -1593,7 +5265,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-200409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rock City",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-200409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00115",
@@ -1607,7 +5309,38 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-210409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Claude Kelly",
+      "featuredArtists": [],
+      "producer": "Soulshock & Karlin",
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-210409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate",
+            "producer"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00116",
@@ -1621,7 +5354,37 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-210409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Rock City",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-210409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   },
   {
     "id": "rnb-00117",
@@ -1635,6 +5398,36 @@
     "source": "https://waynemusicrnb.blogspot.com/2009/04/rnb-260409.html",
     "spotifyAvailable": null,
     "spotifyUrl": null,
-    "spotifyCheckedAt": null
+    "spotifyCheckedAt": null,
+    "metadata": {
+      "schemaVersion": 1,
+      "primaryArtist": "Lil Eddie",
+      "featuredArtists": [],
+      "producer": null,
+      "songwriters": [],
+      "demoFor": null,
+      "genreTags": [],
+      "audioFeatures": {
+        "bpm": null,
+        "key": null,
+        "mode": null,
+        "energy": null,
+        "danceability": null,
+        "mood": null
+      },
+      "relatedRelease": null,
+      "sourceStatus": "historical archive metadata; not individually reverified",
+      "evidence": [
+        {
+          "url": "https://waynemusicrnb.blogspot.com/2009/04/rnb-260409.html",
+          "fields": [
+            "artist",
+            "title",
+            "blogDate"
+          ],
+          "scope": "existing historical blog record"
+        }
+      ]
+    }
   }
 ]
