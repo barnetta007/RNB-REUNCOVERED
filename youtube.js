@@ -41,6 +41,7 @@ async function loadPlaylists(){
  if(preferred){select.value=preferred.id;rememberPlaylist(preferred.id);}
  refreshUI();setMessage(preferred?"YouTube verbunden · Ziel: "+preferred.snippet.title:items.length?items.length+" Playlists geladen. Wähle deine RNB-Playlist.":"Keine eigenen Playlists gefunden. Prüfe deinen YouTube-Kanal.");
  if(player)player.connecting=false;
+ window.dispatchEvent(new Event("rnb-lists-ready"));
 }
 function connect(){
  if(busy)return;
@@ -147,7 +148,7 @@ function showPlayer(id,title){
  $("ytPreviewHost").append(frame);
  const song=directSong||activeSong;
  if(song&&$("ytPreviewTools")){
-  player={id,saved:new Set(),connecting:false};
+  player={id,song,saved:new Set(),connecting:false};
   window.setPreviewSong?.(song);
   $("ytPreviewStatus").textContent=authorized()&&!playlists.length?$("ytMessage").textContent:"";
   $("ytPreviewTools").hidden=false;
@@ -207,6 +208,7 @@ async function addVideo(id,version,button,preview=null){
    if(!result.id)throw Error("YouTube hat den neuen Eintrag nicht bestätigt.");
   }
   preview?.saved.add(p.id);
+ window.dispatchEvent(new CustomEvent("rnb-list-changed",{detail:{list:p.id,video:id,song:(preview?.song||activeSong)?.id}}));
   if(current())button.textContent=exists?"✓ Bereits enthalten":"✓ Hinzugefügt";
   const message=exists?"Schon in „"+title+"“.":"Zu „"+title+"“ hinzugefügt.";
   report(message);
@@ -228,10 +230,25 @@ function open(song,mode="playlist"){
 $("ytConnect").addEventListener("click",connect);$("ytDisconnect").addEventListener("click",disconnect);$("ytSearch").addEventListener("click",()=>search());$("ytResolve").addEventListener("click",()=>search(true));$("ytQuery").addEventListener("keydown",e=>{if(e.key==="Enter")search();});$("ytVideoInput").addEventListener("keydown",e=>{if(e.key==="Enter")search(true);});$("ytClose").addEventListener("click",()=>{if(!busy)$("ytDialog").close();});$("ytDialog").addEventListener("cancel",e=>{if(busy)e.preventDefault();});$("ytDialog").addEventListener("close",()=>{dialogVersion++;activeSong=null;});$("ytPlaylist").addEventListener("change",()=>{const p=selectedPlaylist();rememberPlaylist(p?p.id:"");setMessage(p?"Ziel-Playlist: "+p.snippet.title:"Bitte Ziel-Playlist auswählen.");});document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!authorized()&&token){refreshUI();setMessage("YouTube-Sitzung abgelaufen. Ein Klick zum erneuten Verbinden.");}});$("ytPreviewClose")?.addEventListener("click",()=>$("ytPreviewDialog").close());$("ytPreviewDialog")?.addEventListener("close",stopPreview);$("ytDialog").addEventListener("close",()=>{if($("ytPreviewDialog")?.open)$("ytPreviewDialog").close();stopPreview();});window.addEventListener("rnb-youtube-reset",()=>{if($("ytPreviewDialog")?.open)$("ytPreviewDialog").close();stopPreview();});document.addEventListener("visibilitychange",()=>{if(document.hidden&&!player?.connecting&&$("ytPreviewDialog")?.open)$("ytPreviewDialog").close();});window.addEventListener("pagehide",stopPreview);refreshUI();// Read-only gate: the public API checks availability metadata; the user checks the actual recording.
 // Read-only gate uses the same conservative rules as the repository import pipeline.
 async function autoGate(song,known=[]){if(!window.RnbYouTubeGate)throw Error("Quality Gate nicht geladen.");return window.RnbYouTubeGate.find(song,api,known);}
-window.RnbYT={autoGate,open,openCopy:song=>open(song,"copy"),openListen:listen,authorized,playlistChoices:()=>authorized()?playlists.map(p=>({id:p.id,title:p.snippet?.title||p.id,count:p.contentDetails?.itemCount})):[],selectedPlaylistId:()=>selectedPlaylist()?.id||"",async readPlaylist(id){
+async function lookupVideos(ids){
+ const safe=[...new Set(ids.filter(validId))].slice(0,50);
+ if(!safe.length)return [];
+ const result=await api("videos",{part:"snippet,status,contentDetails",id:safe.join(",")});
+ return result.items||[];
+}
+async function discoverVideos(artist){
+ const run=epoch;
+ const data=await api("search",{part:"snippet",type:"video",videoCategoryId:"10",regionCode:"DE",videoEmbeddable:"true",publishedAfter:"2007-01-01T00:00:00Z",publishedBefore:"2013-01-01T00:00:00Z",maxResults:50,q:'"'+artist+'" R&B'});
+ const ids=[...new Set((data.items||[]).map(x=>x.id?.videoId).filter(validId))];
+ if(!ids.length||run!==epoch)return [];
+ const videos=await api("videos",{part:"snippet,status,contentDetails",id:ids.join(",")});
+ return run===epoch?videos.items||[]:[];
+}
+window.RnbYT={lookupVideos,discoverVideos,autoGate,open,openCopy:song=>open(song,"copy"),openListen:listen,authorized,playlistChoices:()=>authorized()?playlists.map(p=>({id:p.id,title:p.snippet?.title||p.id,count:p.contentDetails?.itemCount})):[],selectedPlaylistId:()=>selectedPlaylist()?.id||"",async readPlaylist(id){
  if(!authorized()||!playlists.some(p=>p.id===id))throw Error("Bitte zuerst deine YouTube-Playlist verbinden.");
- const session=epoch;let pageToken="",items=[];const seen=new Set();
- do{const data=await api("playlistItems",{part:"snippet,contentDetails,status",playlistId:id,maxResults:50,pageToken});if(session!==epoch)throw Error("YouTube-Sitzung wurde gewechselt.");items.push(...(data.items||[]));pageToken=data.nextPageToken||"";if(pageToken&&seen.has(pageToken))throw Error("YouTube hat einen wiederholten Seitentoken geliefert.");seen.add(pageToken);}while(pageToken);
- return items.map(x=>({id:x.contentDetails?.videoId||x.snippet?.resourceId?.videoId||"",title:x.snippet?.title||"Unbekanntes Video",channel:x.snippet?.videoOwnerChannelTitle||"",position:x.snippet?.position,unavailable:/^(private video|deleted video|this video is unavailable)$/i.test(x.snippet?.title||"")}));
+ const session=epoch;let pageToken="",items=[];const seen=new Set();let total;
+ do{const data=await api("playlistItems",{part:"snippet,contentDetails,status",playlistId:id,maxResults:50,pageToken});if(session!==epoch)throw Error("YouTube-Sitzung wurde gewechselt.");total??=data.pageInfo?.totalResults;items.push(...(data.items||[]));pageToken=data.nextPageToken||"";if(pageToken&&seen.has(pageToken))throw Error("YouTube hat einen wiederholten Seitentoken geliefert.");seen.add(pageToken);}while(pageToken);
+ if(Number.isInteger(total)&&total!==items.length)throw Error("Playlist unvollständig. Bitte erneut laden.");
+ return items.map(x=>({id:x.contentDetails?.videoId||x.snippet?.resourceId?.videoId||"",title:x.snippet?.title||"Unbekanntes Video",channel:x.snippet?.videoOwnerChannelTitle||"",position:x.snippet?.position,addedAt:x.snippet?.publishedAt,unavailable:/^(private video|deleted video|this video is unavailable)$/i.test(x.snippet?.title||"")}));
  }};
 })();
