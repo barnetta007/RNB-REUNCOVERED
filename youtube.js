@@ -10,15 +10,16 @@ function rememberPlaylist(id){try{if(id)localStorage.setItem(preferenceKey,JSON.
 let expiryTimer=0;
 const validId=id=>typeof id==="string"&&/^[A-Za-z0-9_-]{11}$/.test(id);
 function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
-function setMessage(text){$("ytMessage").textContent=text;}
+function setMessage(text){if(player?.connecting)$("ytPreviewStatus").textContent=text;$("ytMessage").textContent=text;}
 function dialogMessage(text){$("ytDialogMessage").textContent=text;}
 function authorized(){return !!token&&Date.now()<expires;}
 function refreshUI(){
+ refreshPlayer();
  $("ytConnect").textContent=authorized()?"Google-Konto wechseln":rememberedPlaylist()?"YouTube erneut verbinden":"YouTube verbinden";
  $("ytDisconnect").disabled=!authorized();
  $("ytPlaylist").disabled=!authorized()||!playlists.length||busy;
 }
-function resetSession(){clearTimeout(expiryTimer);epoch++;token="";expires=0;playlists=[];$("ytPlaylist").replaceChildren(new Option("Playlist auswählen",""));refreshUI();window.dispatchEvent(new Event("rnb-youtube-reset"));}
+function resetSession(keepPlayer=false){clearTimeout(expiryTimer);epoch++;token="";expires=0;playlists=[];$("ytPlaylist").replaceChildren(new Option("Playlist auswählen",""));refreshUI();if(!keepPlayer)window.dispatchEvent(new Event("rnb-youtube-reset"));}
 function explain(e){return e&&e.message?e.message:"Unbekannter Fehler";}
 async function api(path,params,body){
  if(!authorized())throw Error("Bitte YouTube erneut verbinden.");
@@ -39,11 +40,12 @@ async function loadPlaylists(){
  const preferred=items.find(p=>p.id===rememberedPlaylist())||items.find(p=>/^r\s*\&?\s*n\s*b$/i.test(p.snippet?.title?.trim()||""))|| (items.length===1?items[0]:null);
  if(preferred){select.value=preferred.id;rememberPlaylist(preferred.id);}
  refreshUI();setMessage(preferred?"YouTube verbunden · Ziel: "+preferred.snippet.title:items.length?items.length+" Playlists geladen. Wähle deine RNB-Playlist.":"Keine eigenen Playlists gefunden. Prüfe deinen YouTube-Kanal.");
+ if(player)player.connecting=false;
 }
 function connect(){
  if(busy)return;
  if(!window.google?.accounts?.oauth2){setMessage("Google-Anmeldung wird nicht geladen. Öffne die Website direkt in Safari und versuche es erneut.");return;}
- const switching=authorized();resetSession();const session=epoch;
+ const switching=authorized();resetSession(!!player?.connecting);const session=epoch;
  try{
  const client=window.google.accounts.oauth2.initTokenClient({client_id:CLIENT_ID,scope:SCOPE,include_granted_scopes:false,callback:async response=>{
  if(session!==epoch)return;
@@ -58,7 +60,35 @@ function connect(){
 function disconnect(){if(busy)return;const old=token;rememberPlaylist("");resetSession();if(old&&window.google?.accounts?.oauth2)window.google.accounts.oauth2.revoke(old,()=>{});setMessage("YouTube getrennt.");}
 function parseVideo(input){const s=input.trim();if(validId(s))return s;try{const u=new URL(s);let id="";if(u.hostname==="youtu.be")id=u.pathname.split("/")[1];else if(["youtube.com","www.youtube.com","m.youtube.com","music.youtube.com"].includes(u.hostname)){id=u.searchParams.get("v")||(/^\/(shorts|embed|live)\//.test(u.pathname)?u.pathname.split("/")[2]:"");}return validId(id)?id:null;}catch{return null;}}
 function selectedPlaylist(){return playlists.find(p=>p.id===$("ytPlaylist").value);}
-function stopPreview(){const host=$("ytPreviewHost");if(host)host.replaceChildren();}
+let player=null;
+function refreshPlayer(){
+ if(!player)return;
+ const list=$("ytPreviewList"),add=$("ytPreviewAdd"),online=authorized();
+ list.replaceChildren(...Array.from($("ytPlaylist").options||[],o=>new Option(o.text,o.value)));
+ list.value=$("ytPlaylist").value;
+ list.hidden=!online||!playlists.length;
+ list.disabled=busy;
+ const saved=online&&player.saved.has(list.value);
+ add.disabled=busy||saved||(online&&!selectedPlaylist());
+ add.textContent=!online?"YouTube verbinden":saved?"✓ Enthalten":"＋ Zur Playlist";
+}
+$("ytPreviewList")?.addEventListener("change",()=>{
+ $("ytPlaylist").value=$("ytPreviewList").value;
+ $("ytPlaylist").dispatchEvent(new Event("change"));
+ $("ytPreviewStatus").textContent="";
+ refreshPlayer();
+});
+$("ytPreviewAdd")?.addEventListener("click",()=>{
+ if(!player||busy)return;
+ if(!authorized()){player.connecting=true;connect();return;}
+ player.connecting=false;
+ addVideo(player.id,dialogVersion,$("ytPreviewAdd"),player);
+});
+function stopPreview(){
+ player=null;
+ window.setPreviewSong?.(null);
+ if($("ytPreviewTools"))$("ytPreviewTools").hidden=true;
+const host=$("ytPreviewHost");if(host)host.replaceChildren();}
 let directSong=null, playRequest=0;
 const playbackKey=song=>"rnb-play-v1:"+song.id;
 function rememberedMatch(song){
@@ -115,6 +145,14 @@ function showPlayer(id,title){
  if(!dialog.open)dialog.showModal();
  const frame=document.createElement("iframe");frame.title="YouTube-Player: "+(title||id);frame.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";frame.allowFullscreen=true;frame.referrerPolicy="strict-origin-when-cross-origin";frame.src="https://www.youtube.com/embed/"+id+"?playsinline=1&autoplay=1&controls=1&origin="+encodeURIComponent(location.origin);
  $("ytPreviewHost").append(frame);
+ const song=directSong||activeSong;
+ if(song&&$("ytPreviewTools")){
+  player={id,saved:new Set(),connecting:false};
+  window.setPreviewSong?.(song);
+  $("ytPreviewStatus").textContent=authorized()&&!playlists.length?$("ytMessage").textContent:"";
+  $("ytPreviewTools").hidden=false;
+  refreshPlayer();
+ }
 }
 function renderResults(items,version){
  const results=$("ytResults");results.replaceChildren();if(!items.length){dialogMessage("Keine passenden Videos gefunden. Versuche einen anderen Suchbegriff oder einen direkten Videolink.");return;}
@@ -144,19 +182,41 @@ async function search(manual=false){
  }catch(e){if(version===dialogVersion&&$("ytDialog").open)dialogMessage(explain(e));}
  finally{if(version===dialogVersion){$("ytSearch").disabled=false;$("ytResolve").disabled=false;}}
 }
-async function addVideo(id,version,button){
- if(!["playlist","listen"].includes(dialogMode)||busy||version!==dialogVersion||!$("ytDialog").open)return;
- const p=selectedPlaylist();if(!p){dialogMessage("Bitte zuerst eine Playlist auswählen.");return;}
- if(!validId(id))return;
- busy=true;refreshUI();$("ytConnect").disabled=true;$("ytDisconnect").disabled=true;$("ytSearch").disabled=true;$("ytResolve").disabled=true;button.disabled=true;dialogMessage("Prüfe, ob das Video schon in „"+p.snippet.title+"“ enthalten ist …");
- try{const check=await api("playlistItems",{part:"id",playlistId:p.id,videoId:id,maxResults:1});
- if(check.items?.length){button.textContent="✓ Bereits enthalten";dialogMessage("Dieses Video ist bereits in deiner Playlist.");return;}
- if(version!==dialogVersion||!$("ytDialog").open){return;}
- const result=await api("playlistItems",{part:"snippet"},{snippet:{playlistId:p.id,resourceId:{kind:"youtube#video",videoId:id}}});
- if(!result.id)throw Error("YouTube hat den neuen Eintrag nicht bestätigt.");
- button.textContent="✓ Hinzugefügt";dialogMessage("Erfolgreich zu „"+p.snippet.title+"“ hinzugefügt.");setMessage("Video erfolgreich zu „"+p.snippet.title+"“ hinzugefügt.");
- }catch(e){button.disabled=false;dialogMessage(explain(e));}
- finally{busy=false;$("ytConnect").disabled=false;$("ytSearch").disabled=false;$("ytResolve").disabled=false;refreshUI();}
+async function addVideo(id,version,button,preview=null){
+ const current=()=>preview?player===preview&&$("ytPreviewDialog").open:
+  ["playlist","listen"].includes(dialogMode)&&version===dialogVersion&&$("ytDialog").open;
+ if(busy||!current()||!validId(id))return;
+ const report=text=>{
+  if(!current())return;
+  if(preview)$("ytPreviewStatus").textContent=text;
+  else dialogMessage(text);
+ };
+ const p=selectedPlaylist();
+ if(!p){report("Bitte zuerst eine Playlist auswählen.");return;}
+ const title=p.snippet?.title||p.id;
+ busy=true;refreshUI();
+ for(const key of ["ytConnect","ytSearch","ytResolve"])$(key).disabled=true;
+ button.disabled=true;
+ report("Prüfe „"+title+"“ …");
+ try{
+  const check=await api("playlistItems",{part:"id",playlistId:p.id,videoId:id,maxResults:1});
+  if(!current())return;
+  const exists=!!check.items?.length;
+  if(!exists){
+   const result=await api("playlistItems",{part:"snippet"},{snippet:{playlistId:p.id,resourceId:{kind:"youtube#video",videoId:id}}});
+   if(!result.id)throw Error("YouTube hat den neuen Eintrag nicht bestätigt.");
+  }
+  preview?.saved.add(p.id);
+  if(current())button.textContent=exists?"✓ Bereits enthalten":"✓ Hinzugefügt";
+  const message=exists?"Schon in „"+title+"“.":"Zu „"+title+"“ hinzugefügt.";
+  report(message);
+  setMessage(message);
+ }catch(e){if(current())button.disabled=false;report(explain(e));}
+ finally{
+  busy=false;
+  for(const key of ["ytConnect","ytSearch","ytResolve"])$(key).disabled=false;
+  refreshUI();
+ }
 }
 function open(song,mode="playlist"){
  const copyOnly=mode==="copy",listenOnly=mode==="listen";
@@ -165,7 +225,7 @@ function open(song,mode="playlist"){
  const p=selectedPlaylist();if(!copyOnly&&!listenOnly&&!p){setMessage("Bitte zuerst deine Ziel-Playlist auswählen.");if(window.openRnbSettings)window.openRnbSettings("youtube");else $("ytPanel").scrollIntoView({behavior:"smooth",block:"center"});return;}
  dialogMode=listenOnly?"listen":copyOnly?"copy":"playlist";activeSong=song;dialogVersion++;$("ytDialogTitle").textContent=song.artist+" – "+song.title;$("ytTarget").textContent=listenOnly?"Direkt in RNB Reuncovered anhören":copyOnly?"Video auswählen · Nur Link kopieren":"Ziel: "+p.snippet.title;const external=$("ytCopyExternal");if(external)external.hidden=!copyOnly;$("ytQuery").value=song.artist+" "+song.title;$("ytVideoInput").value=validId(song.youtubeVideoId)?song.youtubeVideoId:"";$("ytResults").replaceChildren();$("ytSearch").disabled=false;$("ytResolve").disabled=false;dialogMessage("Suche den passenden Upload oder füge einen Videolink ein.");$("ytDialog").showModal();if(copyOnly||listenOnly)search(listenOnly&&validId(song.youtubeVideoId));
 }
-$("ytConnect").addEventListener("click",connect);$("ytDisconnect").addEventListener("click",disconnect);$("ytSearch").addEventListener("click",()=>search());$("ytResolve").addEventListener("click",()=>search(true));$("ytQuery").addEventListener("keydown",e=>{if(e.key==="Enter")search();});$("ytVideoInput").addEventListener("keydown",e=>{if(e.key==="Enter")search(true);});$("ytClose").addEventListener("click",()=>{if(!busy)$("ytDialog").close();});$("ytDialog").addEventListener("cancel",e=>{if(busy)e.preventDefault();});$("ytDialog").addEventListener("close",()=>{dialogVersion++;activeSong=null;});$("ytPlaylist").addEventListener("change",()=>{const p=selectedPlaylist();rememberPlaylist(p?p.id:"");setMessage(p?"Ziel-Playlist: "+p.snippet.title:"Bitte Ziel-Playlist auswählen.");});document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!authorized()&&token){refreshUI();setMessage("YouTube-Sitzung abgelaufen. Ein Klick zum erneuten Verbinden.");}});$("ytPreviewClose")?.addEventListener("click",()=>$("ytPreviewDialog").close());$("ytPreviewDialog")?.addEventListener("close",stopPreview);$("ytDialog").addEventListener("close",()=>{if($("ytPreviewDialog")?.open)$("ytPreviewDialog").close();stopPreview();});window.addEventListener("rnb-youtube-reset",()=>{if($("ytPreviewDialog")?.open)$("ytPreviewDialog").close();stopPreview();});document.addEventListener("visibilitychange",()=>{if(document.hidden&&$("ytPreviewDialog")?.open)$("ytPreviewDialog").close();});window.addEventListener("pagehide",stopPreview);refreshUI();// Read-only gate: the public API checks availability metadata; the user checks the actual recording.
+$("ytConnect").addEventListener("click",connect);$("ytDisconnect").addEventListener("click",disconnect);$("ytSearch").addEventListener("click",()=>search());$("ytResolve").addEventListener("click",()=>search(true));$("ytQuery").addEventListener("keydown",e=>{if(e.key==="Enter")search();});$("ytVideoInput").addEventListener("keydown",e=>{if(e.key==="Enter")search(true);});$("ytClose").addEventListener("click",()=>{if(!busy)$("ytDialog").close();});$("ytDialog").addEventListener("cancel",e=>{if(busy)e.preventDefault();});$("ytDialog").addEventListener("close",()=>{dialogVersion++;activeSong=null;});$("ytPlaylist").addEventListener("change",()=>{const p=selectedPlaylist();rememberPlaylist(p?p.id:"");setMessage(p?"Ziel-Playlist: "+p.snippet.title:"Bitte Ziel-Playlist auswählen.");});document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!authorized()&&token){refreshUI();setMessage("YouTube-Sitzung abgelaufen. Ein Klick zum erneuten Verbinden.");}});$("ytPreviewClose")?.addEventListener("click",()=>$("ytPreviewDialog").close());$("ytPreviewDialog")?.addEventListener("close",stopPreview);$("ytDialog").addEventListener("close",()=>{if($("ytPreviewDialog")?.open)$("ytPreviewDialog").close();stopPreview();});window.addEventListener("rnb-youtube-reset",()=>{if($("ytPreviewDialog")?.open)$("ytPreviewDialog").close();stopPreview();});document.addEventListener("visibilitychange",()=>{if(document.hidden&&!player?.connecting&&$("ytPreviewDialog")?.open)$("ytPreviewDialog").close();});window.addEventListener("pagehide",stopPreview);refreshUI();// Read-only gate: the public API checks availability metadata; the user checks the actual recording.
 // Read-only gate uses the same conservative rules as the repository import pipeline.
 async function autoGate(song,known=[]){if(!window.RnbYouTubeGate)throw Error("Quality Gate nicht geladen.");return window.RnbYouTubeGate.find(song,api,known);}
 window.RnbYT={autoGate,open,openCopy:song=>open(song,"copy"),openListen:listen,authorized,playlistChoices:()=>authorized()?playlists.map(p=>({id:p.id,title:p.snippet?.title||p.id,count:p.contentDetails?.itemCount})):[],selectedPlaylistId:()=>selectedPlaylist()?.id||"",async readPlaylist(id){
