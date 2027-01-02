@@ -102,9 +102,19 @@ function valid(d){
 }
 try{const d=JSON.parse(localStorage.getItem(key));if(valid(d))data=d;}catch{}
 function known(s){return ids.has(s.youtubeVideoId)||links.has(s.id)||pairs.has(identity(s));}
+// Older rows only have a video check time. Freeze the first available group
+// before revalidation so later availability checks never reorder the library.
+function stampLegacy(rows){
+ const pilot=rows.find(t=>t.batchRank&&Date.parse(t.record.checkedAt))?.record.checkedAt;
+ for(const t of rows){
+  if(t.importedAt||t.legacyGroup)continue;
+  const time=Date.parse(t.batchRank?pilot:t.record.checkedAt);
+  if(Number.isFinite(time))t.legacyGroup=Math.floor(time/1000)*1000;
+ }
+}
 function rebuild(){
  if(!base.length)return;
- if(data)data.tracks=consolidate(data.tracks);
+ if(data){stampLegacy(data.tracks);data.tracks=consolidate(data.tracks);}
  const all=new Map(base.map(s=>[s.id,s]));
  for(const t of data?.tracks||[]){
   const id=t.record.videoId,old=all.get(t.id);
@@ -113,7 +123,7 @@ function rebuild(){
   const s=old||{id:t.id,artist:t.artist,title:t.title,blogDate:t.date,producer:"",note:"YouTube · Upload-Datum",source:url(id),focus:false,youtubeSearch:"https://www.youtube.com/results?search_query="+encodeURIComponent(t.artist+" "+t.title)};
   const alt=backups(t);
   const playable=gate.validRecord(t.record)?t:alt.find(a=>gate.validRecord(a.record))||t;
-  all.set(t.id,{...s,title:old?s.title:cleanTitle(s.title),backupVideos:[t,...alt].filter(a=>a!==playable&&gate.validRecord(a.record)&&closeTime(seconds(t),seconds(a))).map(a=>a.record.videoId),batchRank:t.batchRank,privateDiscovery:true,youtubeVideoId:playable.record.videoId,metadata:{...s.metadata,primaryArtist:t.artist.split(/\s+feat\.\s+/i)[0],youtubeAvailability:playable.record}});
+  all.set(t.id,{...s,importedAt:t.importedAt,importTime:Date.parse(t.importedAt)||t.legacyGroup||0,importRank:t.importRank??t.batchRank??0,title:old?s.title:cleanTitle(s.title),backupVideos:[t,...alt].filter(a=>a!==playable&&gate.validRecord(a.record)&&closeTime(seconds(t),seconds(a))).map(a=>a.record.videoId),batchRank:t.batchRank,privateDiscovery:true,youtubeVideoId:playable.record.videoId,metadata:{...s.metadata,primaryArtist:t.artist.split(/\s+feat\.\s+/i)[0],youtubeAvailability:playable.record}});
  }
  songs=[...all.values()];
  names=new Set(songs.map(s=>akey(artist(s))));
@@ -304,6 +314,8 @@ async function discover(opts){
    seen.add(entry.record.videoId);
   }
  }
+ const importedAt=new Date().toISOString();
+ newTracks.forEach((t,index)=>{t.importedAt=importedAt;t.importRank=index+1;});
  data.tracks.push(...newTracks);changed();
  if(opts){opts.done(newTracks,failure);return;}
  say(data.items.length+" Playlist-Einträge · "+newTracks.length+" neue Titel in „Made for you“"+(failure?" · "+failure:""));
@@ -348,7 +360,7 @@ async function run(manual=false,onlySync=false,opts=null){
   if(!onlySync)await verifyTracks();
   if(opts){if(!opts.cancelled&&session===current)await discover(opts);return;}
   if(!onlySync&&(manual||Date.now()-(Date.parse(data.lastSearch)||0)>86400000))await discover();
-  if(manual){$("settingsDialog").close();openMetric("likely");}
+  if(manual){$("settingsDialog").close();openMetric("all");}
  }catch(e){say("YouTube · "+e.message);}
  finally{busy=false;button.disabled=false;if(again){again=false;run(false,true);}}
 }
