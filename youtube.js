@@ -117,7 +117,20 @@ function attach(frame){
   embedded=new window.YT.Player(frame,{events:{
    onReady:()=>{if(current())ready=true;},
    onAutoplayBlocked:()=>{if(current())$("songHint").textContent="Zum Starten im Video auf Play tippen.";},
-   onError:()=>{if(current())$("songHint").textContent="Video nicht verfügbar. Wähle einen anderen Upload oder den nächsten Song.";},
+   onError:e=>{
+    if(!current()||!player)return;
+    const failed=e.target?.getVideoData?.()?.video_id;
+    if(failed&&failed!==player.id)return;
+    const fallback=player.remaining.shift();
+    if(fallback){
+     const rest=player.remaining,title=$("ytPreviewTitle").textContent;
+     stopPreview();
+     showPlayer(fallback,title,rest);
+     $("songHint").textContent="Ersatzvideo wird geladen …";
+     return;
+    }
+    $("songHint").textContent="Video nicht verfügbar. Wähle einen anderen Upload oder den nächsten Song.";
+   },
    onStateChange:e=>{
     if(!current()||e.target.getVideoData()?.video_id!==player?.id)return;
     if(e.data===1)$("songHint").textContent="";
@@ -193,7 +206,7 @@ function preview(id,title,version){
  queue=[];position=-1;navigation();
  showPlayer(id,title);
 }
-function showPlayer(id,title){
+function showPlayer(id,title,remaining){
  const dialog=$("ytPreviewDialog");if(!dialog||!validId(id))return;
  $("ytPreviewExternal").hidden=false;
  $("ytPreviewTitle").textContent=title||"YouTube-Video";$("ytPreviewExternal").href="https://www.youtube.com/watch?v="+id;
@@ -215,7 +228,7 @@ function showPlayer(id,title){
  }
  const song=directSong||activeSong;
  if(song&&$("ytPreviewTools")){
-  player={id,song,saved:new Set(),connecting:false};
+  player={id,song,saved:new Set(),connecting:false,remaining:remaining??(directSong?.backupVideos||[]).filter(v=>validId(v)&&v!==id)};
   window.setPreviewSong?.(song);
   $("ytPreviewStatus").textContent=authorized()&&!playlists.length?$("ytMessage").textContent:"";
   $("ytPreviewTools").hidden=false;
