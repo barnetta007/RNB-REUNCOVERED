@@ -50,6 +50,7 @@ function ensureAPI(){
  }).catch(e=>{apiPromise=null;throw e;});
  return apiPromise;
 }
+window.ensureRnbPlayerAPI=ensureAPI;
 function canPlay(){return dialog.open&&!document.hidden&&playerVisible;}
 function pauseIfHidden(){if(!canPlay()&&ready)try{player.pauseVideo();}catch{}}
 function playableQueue(){return items.map((v,i)=>({v,i})).filter(x=>validId(x.v.id)&&!x.v.unavailable);}
