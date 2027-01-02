@@ -303,13 +303,16 @@ async function lookupVideos(ids){
  const result=await api("videos",{part:"snippet,status,contentDetails",id:safe.join(",")});
  return result.items||[];
 }
-async function discoverVideos(artist){
+async function discoverVideos(artist,{from=2007,to=2012,pageToken}={}){
  const run=epoch;
- const data=await api("search",{part:"snippet",type:"video",videoCategoryId:"10",regionCode:"DE",videoEmbeddable:"true",publishedAfter:"2007-01-01T00:00:00Z",publishedBefore:"2013-01-01T00:00:00Z",maxResults:50,q:'"'+artist+'" R&B'});
+ const data=await api("search",{part:"snippet",type:"video",videoCategoryId:"10",regionCode:"DE",videoEmbeddable:"true",publishedAfter:from+"-01-01T00:00:00Z",publishedBefore:(to+1)+"-01-01T00:00:00Z",pageToken,maxResults:50,q:'"'+artist+'" R&B'});
  const ids=[...new Set((data.items||[]).map(x=>x.id?.videoId).filter(validId))];
  if(!ids.length||run!==epoch)return [];
  const videos=await api("videos",{part:"snippet,status,contentDetails",id:ids.join(",")});
- return run===epoch?videos.items||[]:[];
+ if(run!==epoch)return [];
+ const items=videos.items||[];
+ items.nextPage=data.nextPageToken;
+ return items;
 }
 window.RnbYT={lookupVideos,discoverVideos,autoGate,open,openCopy:song=>open(song,"copy"),openListen:startList,authorized,playlistChoices:()=>authorized()?playlists.map(p=>({id:p.id,title:p.snippet?.title||p.id,count:p.contentDetails?.itemCount})):[],selectedPlaylistId:()=>selectedPlaylist()?.id||"",async readPlaylist(id){
  if(!authorized()||!playlists.some(p=>p.id===id))throw Error("Bitte zuerst deine YouTube-Playlist verbinden.");
