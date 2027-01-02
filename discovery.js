@@ -230,7 +230,7 @@ async function run(manual=false,onlySync=false){
    }
   }
   if(!onlySync&&(manual||Date.now()-(Date.parse(data.lastSearch)||0)>86400000))await discover();
-  if(manual)openMetric("likely");
+  if(manual){$("settingsDialog").close();openMetric("likely");}
  }catch(e){say("YouTube · "+e.message);}
  finally{busy=false;button.disabled=false;if(again){again=false;run(false,true);}}
 }
