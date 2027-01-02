@@ -97,7 +97,7 @@ function score(model,list){
   if(!p.matches)p.confidence="Gering";
  }
 }
-function seeds(){
+function seeds(limit=3){
  const map=new Map();
  function row(a){
   const k=akey(a);
@@ -121,40 +121,60 @@ function seeds(){
   p.rank=p.sum/(2+p.n)+Math.max(0,p.high-6)*.45+Math.min(1.8,.7*Math.log2(1+p.saves));
   return p;
  }).filter(p=>p.k.length>=4&&p.rank>0&&(p.high>=7||p.saves)&&!/[|<>"#]/.test(p.a))
- .sort((a,b)=>Number(recent.includes(a.k))-Number(recent.includes(b.k))||b.rank-a.rank).slice(0,3);
+ .sort((a,b)=>Number(recent.includes(a.k))-Number(recent.includes(b.k))||b.rank-a.rank).slice(0,limit);
 }
-async function discover(){
+async function discover(opts){
  const runId=session;
- const chosen=seeds();
+ const chosen=opts?opts.choose(seeds(24),{artist,akey,known,playlistSong,items:data.items}):seeds();
+ const limit=opts?.limit||12,from=opts?.from||2007,to=opts?.to||2012;
+ const cap=opts?Math.max(4,Math.ceil(limit/Math.min(4,chosen.length))):4;
  if(!chosen.length){say("Noch keine eindeutigen Künstler. Bewerte weitere Songs oder füge Titel zur RNB-Playlist hinzu.");return;}
  const index=new Map(),seen=new Set(ids),groups=new Map();
+ const imported=new Set(data.tracks.map(t=>t.id));
+ for(const t of data.tracks)seen.add(t.record.videoId);
  for(const s of songs){
   for(const t of [s.title,...(s.metadata?.alternateTitles||[])]){const k=pair(artist(s),t);if(!index.has(k))index.set(k,[]);index.get(k).push(s);}
   const v=localGateSong(s);if(v.youtubeVideoId)seen.add(v.youtubeVideoId);
  }
  let failure="";
- for(const p of chosen){
-  say("YouTube-Suche · "+p.a);
+ const pages=chosen.slice(),tokens=new Set();
+ const maxCalls=opts?Math.min(24,Math.max(5,Math.ceil(limit/4))):3;
+ let calls=0;
+ while(pages.length&&calls<maxCalls){
+  if(opts?.cancelled)return;
+  const p=pages.shift();
+  calls++;
+  const message="YouTube-Suche "+calls+"/"+maxCalls+" · "+p.a;
+  say(message);opts?.report(message);
   let videos;
-  try{videos=await yt.discoverVideos(p.a);}catch(e){failure=e.message;break;}
+  try{videos=await yt.discoverVideos(p.a,{from,to,pageToken:p.pageToken});}catch(e){failure=e.message;break;}
+  if(opts?.cancelled)return;
+  if(opts&&videos.nextPage&&!tokens.has(p.k+videos.nextPage)){
+   tokens.add(p.k+videos.nextPage);pages.push({...p,pageToken:videos.nextPage});
+  }
   if(runId!==session||!yt.authorized())return;
   for(const v of videos){
    const n=v.snippet,x=split(n?.title);
-   if(!x||!video(v.id)||seen.has(v.id)||akey(x.artist)!==p.k||n.categoryId!=="10"||!/^20(?:0[789]|1[012])-/.test(n.publishedAt))continue;
+   if(!x||!video(v.id)||seen.has(v.id)||akey(x.artist)!==p.k||n.categoryId!=="10"||!Number.isFinite(Date.parse(n.publishedAt))||+n.publishedAt.slice(0,4)<from||+n.publishedAt.slice(0,4)>to)continue;
    if(/\b(?:remix|cover|live|mix|snippet|reaction|karaoke|instrumental|freestyle|interview|concert|shorts|lyrics video|tutorial|medley|sped up|slowed|preview|part \d+|album|playlist|compilation|type beat|mashup|tribute|reverb|acoustic|nightcore|demo reel)\b/i.test(x.title)||!norm(x.title))continue;
    const k=identity(x),matches=index.get(k)||[];
-   if(pairs.has(k)||matches.length>1)continue;
+   if(k===opts?.exclude||pairs.has(k)||matches.length>1)continue;
    const old=matches[0];
-   if(old&&(rating(old)||known(old)||status(old)==="Not applicable"||passedAvailabilityGate(localGateSong(old))))continue;
+   if(old&&(imported.has(old.id)||rating(old)||known(old)||status(old)==="Not applicable"||passedAvailabilityGate(localGateSong(old))))continue;
    if(!old&&["rockcity","london","mario","evan","drew","note"].includes(p.k)&&!gate.assess(x,v).corroborates)continue;
    const target=old||{artist:p.a,title:x.title};
    const m=gate.assess(target,v);
-   if(!m.ok||m.score<95||!m.dated||!m.music)continue;
+   if(!m.ok||m.score<95||(!m.dated&&(!opts||!(m.official||m.corroborates)))||!m.music)continue;
    const group=groups.get(old?.id||k)||{old,target,p,items:[]};
-   group.items.push(v);groups.set(old?.id||k,group);
+   if(!group.items.some(item=>item.id===v.id))group.items.push(v);groups.set(old?.id||k,group);
+  }
+  if(opts){
+   const countsByArtist=new Map();
+   for(const g of groups.values())countsByArtist.set(g.p.k,Math.min(cap,1+(countsByArtist.get(g.p.k)||0)));
+   if([...countsByArtist.values()].reduce((a,b)=>a+b,0)>=limit&&calls>=Math.min(3,chosen.length))break;
   }
  }
- if(runId!==session)return;
+ if(runId!==session||opts?.cancelled)return;
  const picks=[];
  for(const g of groups.values()){
   const record=gate.select(g.target,g.items);
@@ -162,7 +182,7 @@ async function discover(){
   const v=g.items.find(x=>x.id===record.videoId);
   const date=v.snippet.publishedAt.slice(0,10);
   const affinity=g.old ? (model.scores.get(g.old.id)?.score??50) : 50;
-  const priority=g.p.rank+(affinity-50)/30+(/^(2008|2009)/.test(date) ? .8 : 0)
+  const priority=(opts?.bonus(g.target)||0)+g.p.rank+(affinity-50)/30+(/^(2008|2009)/.test(date) ? .8 : 0)
    +(g.old&&gate.eligible(g.old) ? .6 : 0)+(record.matchScore-95)/10
    +Math.min(.6,(channels.get(norm(record.channel))||0)*.15);
   picks.push({priority,k:g.p.k,track:{id:g.old?.id||idFor(record.videoId),artist:artist(g.target),title:g.target.title,date,record}});
@@ -170,14 +190,16 @@ async function discover(){
  const perArtist=new Map(),newTracks=[];
  for(const x of picks.sort((a,b)=>b.priority-a.priority)){
   const n=perArtist.get(x.k)||0;
-  if(n>=4||seen.has(x.track.record.videoId)||rating(x.track)||status(x.track)==="Not applicable")continue;
+  if(newTracks.length>=limit)break;
+  if(n>=cap||data.tracks.some(t=>t.id===x.track.id)||seen.has(x.track.record.videoId)||rating(x.track)||status(x.track)==="Not applicable")continue;
   seen.add(x.track.record.videoId);perArtist.set(x.k,n+1);newTracks.push(x.track);
  }
- if(!failure){
+ if(!failure&&!opts){
   data.lastSearch=new Date().toISOString();
   data.recent=[...new Set([...(Array.isArray(data.recent)?data.recent:[]),...chosen.map(x=>x.k)])].slice(-6);
  }
  data.tracks.push(...newTracks);changed();
+ if(opts){opts.done(newTracks,failure);return;}
  say(data.items.length+" Playlist-Einträge · "+newTracks.length+" neue Titel in „Made for you“"+(failure?" · "+failure:""));
 }
 
@@ -186,9 +208,9 @@ function list(){
  const all=yt.playlistChoices().filter(p=>/^r\s*&?\s*n\s*b$/i.test(p.title.trim()));
  return all.length===1?all[0]:all.find(p=>p.id===yt.selectedPlaylistId());
 }
-async function run(manual=false,onlySync=false){
+async function run(manual=false,onlySync=false,opts=null){
  if(!base.length)return;
- if(busy){again=true;return;}
+ if(busy){if(opts)opts.report("Eine Suche läuft bereits. Bitte kurz warten.");else again=true;return;}
  if(!yt.authorized()){if(manual)window.openRnbSettings?.("youtube");return;}
  const p=list();
  if(!p){say("Keine eindeutige RNB-Playlist. Bitte in den YouTube-Einstellungen auswählen.");return;}
@@ -218,6 +240,7 @@ async function run(manual=false,onlySync=false){
   changed();
   say(items.length+" Playlist-Einträge · "+data.tracks.length+" YouTube-Funde");
   if(!onlySync)await verifyTracks();
+  if(opts){if(!opts.cancelled&&session===current)await discover(opts);return;}
   if(!onlySync&&(manual||Date.now()-(Date.parse(data.lastSearch)||0)>86400000))await discover();
   if(manual){$("settingsDialog").close();openMetric("likely");}
  }catch(e){say("YouTube · "+e.message);}
@@ -278,6 +301,7 @@ function merge(remote){
  return data;
 }
 window.RnbDiscovery={
+ trial:opts=>run(false,false,opts),
  archive(rows){base=rows;rebuild();if(list())run();},score,known,merge,
  synced(d){syncText(d?d.items.length+" Playlist-Einträge · privat mit Git synchronisiert":"Git bereit · YouTube verbinden");},
  error(msg){syncText("Playlist-Sync fehlgeschlagen · "+msg);}
