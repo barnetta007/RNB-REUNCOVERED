@@ -39,7 +39,7 @@ function rebuild(){
   if(old&&identity(old)!==pair(t.artist,t.title))continue;
   if(!old&&t.id!==idFor(id))continue;
   const s=old||{id:t.id,artist:t.artist,title:t.title,blogDate:t.date,producer:"",note:"YouTube · Upload-Datum",source:url(id),focus:false,youtubeSearch:"https://www.youtube.com/results?search_query="+encodeURIComponent(t.artist+" "+t.title)};
-  all.set(t.id,{...s,privateDiscovery:true,youtubeVideoId:id,metadata:{...s.metadata,primaryArtist:t.artist,youtubeAvailability:t.record}});
+  all.set(t.id,{...s,batchRank:t.batchRank,privateDiscovery:true,youtubeVideoId:id,metadata:{...s.metadata,primaryArtist:t.artist.split(/\s+feat\.\s+/i)[0],youtubeAvailability:t.record}});
  }
  songs=[...all.values()];
  ids=new Set();pairs=new Set();links=new Set();
@@ -217,22 +217,46 @@ async function run(manual=false,onlySync=false){
   data={...data,format,list:p.id,checkedAt:new Date().toISOString(),items,tracks:data?.tracks||[]};
   changed();
   say(items.length+" Playlist-Einträge · "+data.tracks.length+" YouTube-Funde");
-  if(!onlySync){
-   const expired=data.tracks.filter(t=>!gate.validRecord(t.record)).slice(0,50);
-   if(expired.length){
-    const videos=await yt.lookupVideos(expired.map(t=>t.record.videoId));
-    if(current!==session)return;
-    for(const t of expired){
-     const result=gate.select(t,videos.filter(v=>v.id===t.record.videoId));
-     if(gate.validRecord(result))t.record=result;
-    }
-    changed();
-   }
-  }
+  if(!onlySync)await verifyTracks();
   if(!onlySync&&(manual||Date.now()-(Date.parse(data.lastSearch)||0)>86400000))await discover();
   if(manual){$("settingsDialog").close();openMetric("likely");}
  }catch(e){say("YouTube · "+e.message);}
  finally{busy=false;button.disabled=false;if(again){again=false;run(false,true);}}
+}
+// Match the exact bookmarked upload, allowing title decorations recorded at import.
+function checkUpload(t,v){
+ if(!v||v.id!==t.record.videoId)return null;
+ const direct=gate.select(t,[v]);
+ if(gate.validRecord(direct)||!t.batchRank||!t.expectedTitle)return direct;
+ const n=v.snippet;
+ if(!n||norm(n.title)!==norm(t.expectedTitle)||!norm(n.title).includes(norm(t.title)))return null;
+ const name=artist(t),key=akey(name);
+ const names=key==="rockcity"?[key,"rcity"]:[key];
+ const credits=norm(n.title)+" "+norm(n.channelTitle)+" "+norm((n.description||"").slice(0,350));
+ if(!names.some(a=>a.length>=4&&credits.includes(a)))return null;
+ if(/\b(remix|cover|karaoke|reaction|slowed|instrumental|snippet|sped up)\b/i.test(n.title))return null;
+ const canonical={...v,snippet:{...n,title:name+" - "+t.title}};
+ const result=gate.select({...t,artist:name},[canonical]);
+ return {...result,title:n.title};
+}
+let verifying=null;
+function verifyTracks(){
+ if(verifying)return verifying;
+ const current=session;
+ const expired=data.tracks.filter(t=>!gate.validRecord(t.record)).slice(0,50);
+ if(!expired.length)return;
+ verifying=(async()=>{
+  const videos=await yt.lookupVideos(expired.map(t=>t.record.videoId));
+  if(current!==session)return;
+  let updated=false;
+  for(const t of data.tracks){
+   if(!expired.some(x=>x.id===t.id&&x.record.videoId===t.record.videoId))continue;
+   const result=checkUpload(t,videos.find(v=>v.id===t.record.videoId));
+   if(gate.validRecord(result)){t.record=result;updated=true;}
+  }
+  if(updated)changed();
+ })().finally(()=>{verifying=null;});
+ return verifying;
 }
 function merge(remote){
  if(remote&&!valid(remote))throw Error("Unbekanntes Playlist-Format");
@@ -241,12 +265,15 @@ function merge(remote){
   const tracks=new Map();
   for(const t of [...remote.tracks,...(data?.tracks||[])]){
    const old=tracks.get(t.id);
-   if(!old||Date.parse(t.record.checkedAt)>Date.parse(old.record.checkedAt))tracks.set(t.id,t);
+   if(!old||(Date.parse(t.record.checkedAt)||0)>(Date.parse(old.record.checkedAt)||0))tracks.set(t.id,t);
   }
   const newer=!data||Date.parse(remote.checkedAt)>Date.parse(data.checkedAt)?remote:data;
   const search=(Date.parse(data?.lastSearch)||0)>(Date.parse(remote.lastSearch)||0)?data:remote;
   data={...newer,tracks:[...tracks.values()],recent:search.recent,lastSearch:search.lastSearch};
   persist();
+  if(yt.authorized()&&list()?.id===data.list&&data.tracks.some(t=>t.batchRank&&t.record.status==="pending")){
+   Promise.resolve(verifyTracks()).catch(e=>say("YouTube · "+e.message));
+  }
  }
  return data;
 }
