@@ -44,6 +44,24 @@ function init(bridge){
  const now=snapshot(bridge.read());const final=merge(local,now,result.data,"local").data;
  bridge.write(final);saveBase(result.data);blocked=false;last=new Date().toLocaleTimeString();status("Synchronisiert · "+Object.keys(final.ratings).length+" Bewertungen · "+last);
  if(!equal(final,result.data))schedule();
+ if(window.RnbDiscovery){
+  try{
+   const path="/contents/rnb-playlist.json";
+   const res=await request(path+"?ref="+encodeURIComponent(branch));
+   if(!res.ok&&res.status!==404)throw Error("Lesefehler "+res.status);
+   const file=res.ok?await res.json():null;
+   if(file&&(!file.sha||file.encoding!=="base64"||!file.content))throw Error("Datei nicht lesbar");
+   const remote=file?JSON.parse(decode(file.content)):null;
+   const data=window.RnbDiscovery.merge(remote);
+   if(data&&JSON.stringify(data)!==JSON.stringify(remote)){
+    const content=encode(JSON.stringify(data));
+    if(content.length>1350000)throw Error("Playlist-Datei zu groß");
+    const put=await request(path,"PUT",{message:"Sync private RNB playlist and discoveries",branch,content,...(file?{sha:file.sha}:{})});
+    if(!put.ok)throw Error("Schreibfehler "+put.status+" · erneut synchronisieren");
+   }
+   window.RnbDiscovery.synced(data);
+  }catch(e){window.RnbDiscovery.error(e.message);}
+ }
  }catch(e){status("Nicht synchronisiert: "+e.message+" Lokale Daten bleiben erhalten.");}finally{busy=false;controls();}
  }
  function schedule(){if(!token||blocked)return;clearTimeout(timer);timer=setTimeout(()=>{if(busy){schedule();return;}sync();},8000);}
@@ -75,7 +93,7 @@ function init(bridge){
  $("gitSyncDisconnect").addEventListener("click",()=>{clearTimeout(timer);token="";branch="";session++;blocked=false;if(pendingVault?.secret)new Uint8Array(pendingVault.secret).fill(0);pendingVault=null;status("Getrennt. Lokale Daten bleiben erhalten.");controls();});
  $("gitSyncNow").addEventListener("click",()=>{if(!blocked)sync();else status("Bitte zuerst Konflikte auflösen.");});
  for(const [id,p] of [["gitPreferLocal","local"],["gitPreferRemote","remote"]])$(id).addEventListener("click",()=>{if(confirm("Nur bei widersprüchlichen Einträgen "+(p==="local"?"den lokalen Stand":"den Git-Stand")+" übernehmen?"))sync(p);});
- window.addEventListener("online",schedule);document.addEventListener("visibilitychange",()=>{if(!document.hidden)schedule();});controls();if(vault?.has())status("Gespeicherter Token verfügbar. Per Passkey entsperren.");return {schedule};
+ window.addEventListener("online",schedule);document.addEventListener("visibilitychange",()=>{if(!document.hidden)schedule();});controls();if(vault?.has())status("Gespeicherter Token verfügbar. Per Passkey entsperren.");return {schedule,connected:()=>!!token};
 }
 root.RnbGitSync={init,merge,equal,clean,empty};
 })(typeof window!=="undefined"?window:globalThis);
