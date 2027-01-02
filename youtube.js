@@ -86,16 +86,10 @@ $("ytPreviewAdd")?.addEventListener("click",()=>{
  addVideo(player.id,dialogVersion,$("ytPreviewAdd"),player);
 });
 let queue=[],position=-1,embedded=null,ready=false,generation=0;
-const autoKey="rnb-auto-next-v1";
-try{$("songAuto").checked=localStorage.getItem(autoKey)==="yes";}catch{}
-$("songAuto")?.addEventListener("change",()=>{
- try{localStorage.setItem(autoKey,$("songAuto").checked?"yes":"no");}catch{}
-});
 function navigation(){
  if(!$("songNav"))return;
  const visible=position>=0&&queue.length>1;
  $("songNav").hidden=!visible;
- $("songAutoLabel").hidden=!visible;
  $("songPrev").disabled=position<=0;
  $("songNext").disabled=position<0||position>=queue.length-1;
  $("songPosition").textContent=visible?(position+1)+" / "+queue.length:"";
@@ -127,7 +121,7 @@ function attach(frame){
    onStateChange:e=>{
     if(!current()||e.target.getVideoData()?.video_id!==player?.id)return;
     if(e.data===1)$("songHint").textContent="";
-    if(e.data===0&&$("songAuto").checked&&!document.hidden)move(1);
+    if(e.data===0&&!document.hidden)move(1);
    }
   }});
  }).catch(()=>{if(current())$("songHint").textContent="Automatischer Wechsel nicht verfügbar. Weiter und Zurück funktionieren manuell.";});
